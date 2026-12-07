@@ -2,10 +2,8 @@
 # Prérequis : Settings → Pages → Source = « GitHub Actions ».
 name: Deploy frontend to GitHub Pages
 
+# Déclenchement manuel uniquement : Actions → Deploy frontend to GitHub Pages → Run workflow
 on:
-  push:
-    branches: [main]
-    paths: ['frontend/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:
