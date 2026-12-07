@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../maxi-studio"
+		},
+		{
+			"path": "../strapi"
+		}
+	],
+	"settings": {
+		"workbench.colorTheme": "GitHub Light Monochrome Focused"
+	}
+}

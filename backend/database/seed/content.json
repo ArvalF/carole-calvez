@@ -1,0 +1,1278 @@
+{
+  "conferences": [
+    {
+      "title": "Le design à fleur de sens",
+      "slug": "le-design-a-fleur-de-sens",
+      "kind": "Conférence",
+      "event": "Maison & Objet",
+      "year": "2026",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+      "figures": [
+        {
+          "image": {
+            "$media": "fleur-orange-abstraite.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        },
+        {
+          "image": {
+            "$media": "verrerie-noir-blanc.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        },
+        {
+          "image": {
+            "$media": "exposition-visiteurs.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        },
+        {
+          "image": {
+            "$media": "laboratoire-flacons.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        }
+      ],
+      "sortOrder": 1
+    },
+    {
+      "title": "Les nouveaux codes de l’hospitalité et le design olfactif",
+      "slug": "les-nouveaux-codes-de-l-hospitalite",
+      "kind": "Conférence",
+      "event": "Maison & Objet",
+      "year": "2026",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+      "figures": [
+        {
+          "image": {
+            "$media": "verres-cristal.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        },
+        {
+          "image": {
+            "$media": "portfolio-gants.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        }
+      ],
+      "sortOrder": 2
+    },
+    {
+      "title": "La villa par les sens",
+      "slug": "la-villa-par-les-sens",
+      "kind": "Conférence",
+      "event": "Maison & Objet",
+      "year": "2026",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+      "figures": [
+        {
+          "image": {
+            "$media": "verres-cristal.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        },
+        {
+          "image": {
+            "$media": "installation-manteau.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        },
+        {
+          "image": {
+            "$media": "portfolio-gants.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        },
+        {
+          "image": {
+            "$media": "verrerie-noir-blanc.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        },
+        {
+          "image": {
+            "$media": "laboratoire-flacons.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        },
+        {
+          "image": {
+            "$media": "cylindre-verre.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        }
+      ],
+      "sortOrder": 3
+    },
+    {
+      "title": "Réinventer la visite guidée : quand l’olfaction soutient le discours",
+      "slug": "reinventer-la-visite-guidee",
+      "kind": "Conférence",
+      "event": "Maison & Objet",
+      "year": "2026",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+      "figures": [
+        {
+          "image": {
+            "$media": "portfolio-gants.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        },
+        {
+          "image": {
+            "$media": "installation-manteau.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        }
+      ],
+      "sortOrder": 4
+    },
+    {
+      "title": "La villa par les sens",
+      "slug": "la-villa-par-les-sens-2",
+      "kind": "Conférence",
+      "event": "Maison & Objet",
+      "year": "2026",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+      "figures": [
+        {
+          "image": {
+            "$media": "fleur-hellebore.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        },
+        {
+          "image": {
+            "$media": "chrysanthemes-flou.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        },
+        {
+          "image": {
+            "$media": "petales-orange-ciel.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        }
+      ],
+      "sortOrder": 5
+    },
+    {
+      "title": "Réinventer la visite guidée : quand l’olfaction soutient le discours",
+      "slug": "reinventer-la-visite-guidee-2",
+      "kind": "Conférence",
+      "event": "Maison & Objet",
+      "year": "2026",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+      "figures": [
+        {
+          "image": {
+            "$media": "tourbillon-fleurs.jpg"
+          },
+          "caption": "Légende de l’image, lorem ipsum doloreum maxima"
+        }
+      ],
+      "sortOrder": 6
+    }
+  ],
+  "projects": [
+    {
+      "title": "La Villa Savoye",
+      "slug": "la-villa-savoye",
+      "year": "2026",
+      "subtitle": "Natures intérieures",
+      "category": "Création de parfum",
+      "client": "Musée d’Histoire Naturelle",
+      "excerpt": "Invitation à concevoir la partie olfactive de l’installation d’Anaïs Tondeur pour l’exposition temporaire *Platéosaure, ceci est un dinosaure* présentée au Muséum d’Histoire naturelle de Neuchâtel.",
+      "cover": {
+        "$media": "fleur-hellebore.jpg"
+      },
+      "blocks": [
+        {
+          "__component": "project.cover",
+          "image": {
+            "$media": "chrysanthemes-flou.jpg",
+            "alt": "Chrysanthèmes blancs photographiés en mouvement"
+          },
+          "format": "landscape"
+        },
+        {
+          "__component": "project.overview",
+          "contextLabel": "Contexte",
+          "context": "Invitation à concevoir la partie olfactive de l’installation d’Anaïs Tondeur pour l’exposition temporaire *Platéosaure, ceci est un dinosaure* présentée au Muséum d’Histoire naturelle de Neuchâtel (CH)",
+          "figures": [
+            {
+              "image": {
+                "$media": "verrerie-noir-blanc.jpg"
+              },
+              "caption": "Légende de l’image, lorem ipsum doloreum"
+            },
+            {
+              "image": {
+                "$media": "villa-savoye.jpg"
+              },
+              "caption": "Légende de l’image, lorem ipsum doloreum"
+            }
+          ],
+          "creationsLabel": "Réalisations olfactives",
+          "creations": [
+            {
+              "name": "La salle à manger",
+              "notes": [
+                {
+                  "text": "Notes aqueuses\nNotes brumeuses"
+                }
+              ]
+            },
+            {
+              "name": "La chambre",
+              "notes": [
+                {
+                  "label": "Top notes",
+                  "text": "Bergamotes, rose, jasmin"
+                },
+                {
+                  "label": "Middle notes",
+                  "text": "Baies, cardamome, sauge"
+                },
+                {
+                  "label": "Base notes",
+                  "text": "Ambre, cerfeuil, patchouli"
+                }
+              ]
+            },
+            {
+              "name": "La salle à manger",
+              "notes": [
+                {
+                  "text": "Notes aqueuses"
+                }
+              ]
+            },
+            {
+              "name": "La salle de bain",
+              "notes": [
+                {
+                  "label": "Top notes",
+                  "text": "Bergamotes, rose, jasmin"
+                },
+                {
+                  "label": "Middle notes",
+                  "text": "Baies, cardamome, sauge"
+                },
+                {
+                  "label": "Base notes",
+                  "text": "Ambre, cerfeuil, patchouli"
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Sujet d’étude",
+              "text": "Comment incarner la présence vivante d’une espèce disparue il y a 210 millions d’années ? Comment donner à sentir le souffle d’un dinosaure dans un espace de 10m2 sans envahir l’espace ?",
+              "expanded": true
+            },
+            {
+              "label": "Collaborateurs & contributeurs",
+              "text": "Co-création avec Anaïs Tondeur, artiste plasticienne.\\\nAvec la contribution de Grégoire Bosset assisté de Dimitri Siig (développement et réalisation), Aurèle Louis (composition sonore), Roland Salesse (neurobiologie de l’olfaction, INRA), Marc Higgin (anthropologue, CRESSON, CNRS)",
+              "expanded": true
+            },
+            {
+              "label": "Odeur(s) créée(s)",
+              "text": "Reconstitution de l’odeur centrale de l’installation, l’haleine du Platéosaure, comprenant :\\\n– la macération de plusieurs semaines des prêles et des fougères, plantes proches de celles dont se nourrissait l’animal\\\n– l’évaluation au nez et développement de la première formule de parfum d’après les notes olfactives des macérats évoquant le citron confit, la peau de poisson, le champignon ou la térébenthine\n\nCréation de 2 odeurs supplémentaires (terreuse et herbacée)",
+              "expanded": false
+            },
+            {
+              "label": "Incarnation, scénographie & diffusion",
+              "text": "Dans une pièce sombre, sans cartel annonçant l’effluve, le visiteur était préparé à percevoir une odeur faible avec la mise en place d’un rideau olfactif disposé à l’entrée de la salle servant de premier signal odorant, celui de la terre. Une très légère odeur herbacée flottait ensuite dans l’espace, disparaissant au moment du souffle pour réapparaître par la suite. Une brume figurait le souffle et la perception de l’haleine. L’objectif était de tromper le cerveau du visiteur pour garantir une expérience réussie.\n\nRéalisation d’un cahier des charges de la scénographie. Etude de la perception des odeurs dans l’espace : détermination du matériel, des dispositifs de diffusion et des emplacements réflexion sur la maîtrise spatiale du souffle et de l’haleine diffusés.",
+              "expanded": false
+            }
+          ]
+        },
+        {
+          "__component": "project.image",
+          "figure": {
+            "image": {
+              "$media": "verres-nikon.jpg"
+            },
+            "caption": "Légende de l’image, lorem ipsum doloreum"
+          },
+          "format": "landscape"
+        },
+        {
+          "__component": "project.image-pair",
+          "items": [
+            {
+              "figure": {
+                "image": {
+                  "$media": "villa-savoye.jpg"
+                },
+                "caption": "Légende de l’image, lorem ipsum doloreum"
+              },
+              "format": "landscape"
+            },
+            {
+              "figure": {
+                "image": {
+                  "$media": "verrerie-noir-blanc.jpg"
+                },
+                "caption": "Légende de l’image, lorem ipsum doloreum"
+              },
+              "format": "portrait"
+            }
+          ]
+        },
+        {
+          "__component": "project.image-pair",
+          "items": [
+            {
+              "figure": {
+                "image": {
+                  "$media": "villa-savoye.jpg"
+                },
+                "caption": "Légende de l’image, lorem ipsum doloreum"
+              },
+              "format": "portrait"
+            },
+            {
+              "figure": {
+                "image": {
+                  "$media": "verrerie-noir-blanc.jpg"
+                },
+                "caption": "Légende de l’image, lorem ipsum doloreum"
+              },
+              "format": "portrait"
+            }
+          ]
+        },
+        {
+          "__component": "project.image",
+          "figure": {
+            "image": {
+              "$media": "fleur-hellebore.jpg"
+            },
+            "caption": "Légende de l’image, lorem ipsum doloreum"
+          },
+          "format": "portrait"
+        }
+      ],
+      "relatedTitle": "Autres réalisations",
+      "relatedProjects": [
+        {
+          "$project": "la-demeure-de-ronsar"
+        },
+        {
+          "$project": "la-momification-egyptienne"
+        },
+        {
+          "$project": "le-plateosaure"
+        }
+      ],
+      "sortOrder": 1
+    },
+    {
+      "title": "La Demeure de Ronsar",
+      "slug": "la-demeure-de-ronsar",
+      "year": "2026",
+      "subtitle": "Natures intérieures",
+      "category": "Création de parfum",
+      "client": "Musée d’Histoire Naturelle",
+      "excerpt": "Invitation à concevoir la partie olfactive de l’installation d’Anaïs Tondeur pour l’exposition temporaire *Platéosaure, ceci est un dinosaure* présentée au Muséum d’Histoire naturelle de Neuchâtel.",
+      "cover": {
+        "$media": "exposition-visiteurs.jpg"
+      },
+      "blocks": [
+        {
+          "__component": "project.cover",
+          "image": {
+            "$media": "villa-savoye.jpg",
+            "alt": "La Villa Savoye au crépuscule"
+          },
+          "format": "portrait"
+        },
+        {
+          "__component": "project.overview",
+          "contextLabel": "Contexte",
+          "context": "Invitation à concevoir la partie olfactive de l’installation d’Anaïs Tondeur pour l’exposition temporaire *Platéosaure, ceci est un dinosaure* présentée au Muséum d’Histoire naturelle de Neuchâtel (CH)",
+          "figures": [
+            {
+              "image": {
+                "$media": "verrerie-noir-blanc.jpg"
+              },
+              "caption": "Légende de l’image, lorem ipsum doloreum"
+            }
+          ],
+          "creationsLabel": "Réalisations olfactives",
+          "creations": [
+            {
+              "name": "La salle à manger",
+              "notes": [
+                {
+                  "text": "Notes aqueuses\nNotes brumeuses"
+                }
+              ]
+            },
+            {
+              "name": "La chambre",
+              "notes": [
+                {
+                  "label": "Top notes",
+                  "text": "Bergamotes, rose, jasmin"
+                },
+                {
+                  "label": "Middle notes",
+                  "text": "Baies, cardamome, sauge"
+                },
+                {
+                  "label": "Base notes",
+                  "text": "Ambre, cerfeuil, patchouli"
+                }
+              ]
+            },
+            {
+              "name": "La salle à manger",
+              "notes": [
+                {
+                  "text": "Notes aqueuses"
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Sujet d’étude",
+              "text": "Comment incarner la présence vivante d’une espèce disparue il y a 210 millions d’années ? Comment donner à sentir le souffle d’un dinosaure dans un espace de 10m2 sans envahir l’espace ?",
+              "expanded": true
+            },
+            {
+              "label": "Collaborateurs & contributeurs",
+              "text": "Co-création avec Anaïs Tondeur, artiste plasticienne.\\\nAvec la contribution de Grégoire Bosset assisté de Dimitri Siig (développement et réalisation), Aurèle Louis (composition sonore), Roland Salesse (neurobiologie de l’olfaction, INRA), Marc Higgin (anthropologue, CRESSON, CNRS)",
+              "expanded": true
+            },
+            {
+              "label": "Odeur(s) créée(s)",
+              "text": "Reconstitution de l’odeur centrale de l’installation, l’haleine du Platéosaure, comprenant :\\\n– la macération de plusieurs semaines des prêles et des fougères, plantes proches de celles dont se nourrissait l’animal\\\n– l’évaluation au nez et développement de la première formule de parfum d’après les notes olfactives des macérats évoquant le citron confit, la peau de poisson, le champignon ou la térébenthine\n\nCréation de 2 odeurs supplémentaires (terreuse et herbacée)",
+              "expanded": false
+            },
+            {
+              "label": "Incarnation, scénographie & diffusion",
+              "text": "Dans une pièce sombre, sans cartel annonçant l’effluve, le visiteur était préparé à percevoir une odeur faible avec la mise en place d’un rideau olfactif disposé à l’entrée de la salle servant de premier signal odorant, celui de la terre. Une très légère odeur herbacée flottait ensuite dans l’espace, disparaissant au moment du souffle pour réapparaître par la suite. Une brume figurait le souffle et la perception de l’haleine. L’objectif était de tromper le cerveau du visiteur pour garantir une expérience réussie.\n\nRéalisation d’un cahier des charges de la scénographie. Etude de la perception des odeurs dans l’espace : détermination du matériel, des dispositifs de diffusion et des emplacements réflexion sur la maîtrise spatiale du souffle et de l’haleine diffusés.",
+              "expanded": false
+            }
+          ]
+        },
+        {
+          "__component": "project.image",
+          "figure": {
+            "image": {
+              "$media": "fleur-hellebore.jpg"
+            },
+            "caption": "Légende de l’image, lorem ipsum doloreum"
+          },
+          "format": "portrait"
+        }
+      ],
+      "relatedTitle": "Autres réalisations",
+      "relatedProjects": [
+        {
+          "$project": "la-villa-savoye"
+        },
+        {
+          "$project": "la-momification-egyptienne"
+        },
+        {
+          "$project": "le-plateosaure"
+        }
+      ],
+      "sortOrder": 2
+    },
+    {
+      "title": "La momification égyptienne",
+      "slug": "la-momification-egyptienne",
+      "year": "2026",
+      "subtitle": "Natures intérieures",
+      "category": "Création de parfum",
+      "client": "Musée d’Histoire Naturelle",
+      "excerpt": "Invitation à concevoir la partie olfactive de l’installation d’Anaïs Tondeur pour l’exposition temporaire *Platéosaure, ceci est un dinosaure* présentée au Muséum d’Histoire naturelle de Neuchâtel.",
+      "cover": {
+        "$media": "verrerie-noir-blanc.jpg"
+      },
+      "blocks": [
+        {
+          "__component": "project.cover",
+          "image": {
+            "$media": "chrysanthemes-flou.jpg",
+            "alt": "Chrysanthèmes blancs photographiés en mouvement"
+          },
+          "format": "landscape"
+        },
+        {
+          "__component": "project.overview",
+          "contextLabel": "Contexte",
+          "context": "Invitation à concevoir la partie olfactive de l’installation d’Anaïs Tondeur pour l’exposition temporaire *Platéosaure, ceci est un dinosaure* présentée au Muséum d’Histoire naturelle de Neuchâtel (CH)",
+          "figures": [
+            {
+              "image": {
+                "$media": "verrerie-noir-blanc.jpg"
+              },
+              "caption": "Légende de l’image, lorem ipsum doloreum"
+            },
+            {
+              "image": {
+                "$media": "villa-savoye.jpg"
+              },
+              "caption": "Légende de l’image, lorem ipsum doloreum"
+            }
+          ],
+          "creationsLabel": "Réalisations olfactives",
+          "creations": [
+            {
+              "name": "La salle à manger",
+              "notes": [
+                {
+                  "text": "Notes aqueuses\nNotes brumeuses"
+                }
+              ]
+            },
+            {
+              "name": "La chambre",
+              "notes": [
+                {
+                  "label": "Top notes",
+                  "text": "Bergamotes, rose, jasmin"
+                },
+                {
+                  "label": "Middle notes",
+                  "text": "Baies, cardamome, sauge"
+                },
+                {
+                  "label": "Base notes",
+                  "text": "Ambre, cerfeuil, patchouli"
+                }
+              ]
+            },
+            {
+              "name": "La salle à manger",
+              "notes": [
+                {
+                  "text": "Notes aqueuses"
+                }
+              ]
+            },
+            {
+              "name": "La salle de bain",
+              "notes": [
+                {
+                  "label": "Top notes",
+                  "text": "Bergamotes, rose, jasmin"
+                },
+                {
+                  "label": "Middle notes",
+                  "text": "Baies, cardamome, sauge"
+                },
+                {
+                  "label": "Base notes",
+                  "text": "Ambre, cerfeuil, patchouli"
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Sujet d’étude",
+              "text": "Comment incarner la présence vivante d’une espèce disparue il y a 210 millions d’années ? Comment donner à sentir le souffle d’un dinosaure dans un espace de 10m2 sans envahir l’espace ?",
+              "expanded": true
+            },
+            {
+              "label": "Collaborateurs & contributeurs",
+              "text": "Co-création avec Anaïs Tondeur, artiste plasticienne.\\\nAvec la contribution de Grégoire Bosset assisté de Dimitri Siig (développement et réalisation), Aurèle Louis (composition sonore), Roland Salesse (neurobiologie de l’olfaction, INRA), Marc Higgin (anthropologue, CRESSON, CNRS)",
+              "expanded": true
+            },
+            {
+              "label": "Odeur(s) créée(s)",
+              "text": "Reconstitution de l’odeur centrale de l’installation, l’haleine du Platéosaure, comprenant :\\\n– la macération de plusieurs semaines des prêles et des fougères, plantes proches de celles dont se nourrissait l’animal\\\n– l’évaluation au nez et développement de la première formule de parfum d’après les notes olfactives des macérats évoquant le citron confit, la peau de poisson, le champignon ou la térébenthine\n\nCréation de 2 odeurs supplémentaires (terreuse et herbacée)",
+              "expanded": false
+            },
+            {
+              "label": "Incarnation, scénographie & diffusion",
+              "text": "Dans une pièce sombre, sans cartel annonçant l’effluve, le visiteur était préparé à percevoir une odeur faible avec la mise en place d’un rideau olfactif disposé à l’entrée de la salle servant de premier signal odorant, celui de la terre. Une très légère odeur herbacée flottait ensuite dans l’espace, disparaissant au moment du souffle pour réapparaître par la suite. Une brume figurait le souffle et la perception de l’haleine. L’objectif était de tromper le cerveau du visiteur pour garantir une expérience réussie.\n\nRéalisation d’un cahier des charges de la scénographie. Etude de la perception des odeurs dans l’espace : détermination du matériel, des dispositifs de diffusion et des emplacements réflexion sur la maîtrise spatiale du souffle et de l’haleine diffusés.",
+              "expanded": false
+            }
+          ]
+        },
+        {
+          "__component": "project.image",
+          "figure": {
+            "image": {
+              "$media": "verres-nikon.jpg"
+            },
+            "caption": "Légende de l’image, lorem ipsum doloreum"
+          },
+          "format": "landscape"
+        },
+        {
+          "__component": "project.image-pair",
+          "items": [
+            {
+              "figure": {
+                "image": {
+                  "$media": "villa-savoye.jpg"
+                },
+                "caption": "Légende de l’image, lorem ipsum doloreum"
+              },
+              "format": "landscape"
+            },
+            {
+              "figure": {
+                "image": {
+                  "$media": "verrerie-noir-blanc.jpg"
+                },
+                "caption": "Légende de l’image, lorem ipsum doloreum"
+              },
+              "format": "portrait"
+            }
+          ]
+        },
+        {
+          "__component": "project.image-pair",
+          "items": [
+            {
+              "figure": {
+                "image": {
+                  "$media": "villa-savoye.jpg"
+                },
+                "caption": "Légende de l’image, lorem ipsum doloreum"
+              },
+              "format": "portrait"
+            },
+            {
+              "figure": {
+                "image": {
+                  "$media": "verrerie-noir-blanc.jpg"
+                },
+                "caption": "Légende de l’image, lorem ipsum doloreum"
+              },
+              "format": "portrait"
+            }
+          ]
+        },
+        {
+          "__component": "project.image",
+          "figure": {
+            "image": {
+              "$media": "fleur-hellebore.jpg"
+            },
+            "caption": "Légende de l’image, lorem ipsum doloreum"
+          },
+          "format": "portrait"
+        }
+      ],
+      "relatedTitle": "Autres réalisations",
+      "relatedProjects": [
+        {
+          "$project": "la-villa-savoye"
+        },
+        {
+          "$project": "la-demeure-de-ronsar"
+        },
+        {
+          "$project": "le-plateosaure"
+        }
+      ],
+      "sortOrder": 3
+    },
+    {
+      "title": "Le Plaétosaure",
+      "slug": "le-plateosaure",
+      "year": "2026",
+      "subtitle": "Natures intérieures",
+      "category": "Création de parfum",
+      "client": "Musée d’Histoire Naturelle",
+      "excerpt": "Invitation à concevoir la partie olfactive de l’installation d’Anaïs Tondeur pour l’exposition temporaire *Platéosaure, ceci est un dinosaure* présentée au Muséum d’Histoire naturelle de Neuchâtel.",
+      "cover": {
+        "$media": "portfolio-gants.jpg"
+      },
+      "blocks": [
+        {
+          "__component": "project.cover",
+          "image": {
+            "$media": "villa-savoye.jpg",
+            "alt": "La Villa Savoye au crépuscule"
+          },
+          "format": "portrait"
+        },
+        {
+          "__component": "project.overview",
+          "contextLabel": "Contexte",
+          "context": "Invitation à concevoir la partie olfactive de l’installation d’Anaïs Tondeur pour l’exposition temporaire *Platéosaure, ceci est un dinosaure* présentée au Muséum d’Histoire naturelle de Neuchâtel (CH)",
+          "figures": [
+            {
+              "image": {
+                "$media": "verrerie-noir-blanc.jpg"
+              },
+              "caption": "Légende de l’image, lorem ipsum doloreum"
+            }
+          ],
+          "creationsLabel": "Réalisations olfactives",
+          "creations": [
+            {
+              "name": "La salle à manger",
+              "notes": [
+                {
+                  "text": "Notes aqueuses\nNotes brumeuses"
+                }
+              ]
+            },
+            {
+              "name": "La chambre",
+              "notes": [
+                {
+                  "label": "Top notes",
+                  "text": "Bergamotes, rose, jasmin"
+                },
+                {
+                  "label": "Middle notes",
+                  "text": "Baies, cardamome, sauge"
+                },
+                {
+                  "label": "Base notes",
+                  "text": "Ambre, cerfeuil, patchouli"
+                }
+              ]
+            },
+            {
+              "name": "La salle à manger",
+              "notes": [
+                {
+                  "text": "Notes aqueuses"
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Sujet d’étude",
+              "text": "Comment incarner la présence vivante d’une espèce disparue il y a 210 millions d’années ? Comment donner à sentir le souffle d’un dinosaure dans un espace de 10m2 sans envahir l’espace ?",
+              "expanded": true
+            },
+            {
+              "label": "Collaborateurs & contributeurs",
+              "text": "Co-création avec Anaïs Tondeur, artiste plasticienne.\\\nAvec la contribution de Grégoire Bosset assisté de Dimitri Siig (développement et réalisation), Aurèle Louis (composition sonore), Roland Salesse (neurobiologie de l’olfaction, INRA), Marc Higgin (anthropologue, CRESSON, CNRS)",
+              "expanded": true
+            },
+            {
+              "label": "Odeur(s) créée(s)",
+              "text": "Reconstitution de l’odeur centrale de l’installation, l’haleine du Platéosaure, comprenant :\\\n– la macération de plusieurs semaines des prêles et des fougères, plantes proches de celles dont se nourrissait l’animal\\\n– l’évaluation au nez et développement de la première formule de parfum d’après les notes olfactives des macérats évoquant le citron confit, la peau de poisson, le champignon ou la térébenthine\n\nCréation de 2 odeurs supplémentaires (terreuse et herbacée)",
+              "expanded": false
+            },
+            {
+              "label": "Incarnation, scénographie & diffusion",
+              "text": "Dans une pièce sombre, sans cartel annonçant l’effluve, le visiteur était préparé à percevoir une odeur faible avec la mise en place d’un rideau olfactif disposé à l’entrée de la salle servant de premier signal odorant, celui de la terre. Une très légère odeur herbacée flottait ensuite dans l’espace, disparaissant au moment du souffle pour réapparaître par la suite. Une brume figurait le souffle et la perception de l’haleine. L’objectif était de tromper le cerveau du visiteur pour garantir une expérience réussie.\n\nRéalisation d’un cahier des charges de la scénographie. Etude de la perception des odeurs dans l’espace : détermination du matériel, des dispositifs de diffusion et des emplacements réflexion sur la maîtrise spatiale du souffle et de l’haleine diffusés.",
+              "expanded": false
+            }
+          ]
+        },
+        {
+          "__component": "project.image",
+          "figure": {
+            "image": {
+              "$media": "fleur-hellebore.jpg"
+            },
+            "caption": "Légende de l’image, lorem ipsum doloreum"
+          },
+          "format": "portrait"
+        }
+      ],
+      "relatedTitle": "Autres réalisations",
+      "relatedProjects": [
+        {
+          "$project": "la-villa-savoye"
+        },
+        {
+          "$project": "la-demeure-de-ronsar"
+        },
+        {
+          "$project": "la-momification-egyptienne"
+        }
+      ],
+      "sortOrder": 4
+    }
+  ],
+  "singles": {
+    "global": {
+      "siteName": "Bureau Carole Calvez",
+      "tagline": "Recherche, Création et Scénographie olfactive",
+      "navigation": [
+        {
+          "label": "Le laboratoire",
+          "url": "/laboratoire"
+        },
+        {
+          "label": "Réalisations",
+          "url": "/projets"
+        },
+        {
+          "label": "Conférences",
+          "url": "/conferences"
+        },
+        {
+          "label": "À propos",
+          "action": "about"
+        }
+      ],
+      "languageSwitchLabel": "Fr/En",
+      "contactTitle": "Restons en contact",
+      "contactSubtitle": "Projets, commandes et collaborations",
+      "newsletterPlaceholder": "Entrer votre email",
+      "newsletterButtonLabel": "S’inscrire",
+      "socialLinks": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/bureaucarolecalvez"
+        },
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com"
+        },
+        {
+          "label": "Email",
+          "url": "mailto:hello@bureaucarolecalvez.com"
+        }
+      ],
+      "credits": [
+        {
+          "role": "Design by",
+          "name": "BUREAU FRITIAU"
+        },
+        {
+          "role": "Development by",
+          "name": "Hector"
+        },
+        {
+          "role": "Photography by",
+          "name": "John Doe and Jane Doe"
+        },
+        {
+          "role": "Accompagnement stratégique et éditorial",
+          "name": "Lisa Cadot"
+        }
+      ],
+      "defaultSeo": {
+        "metaTitle": "Bureau Carole Calvez",
+        "metaDescription": "Recherche, Création et Scénographie olfactive"
+      }
+    },
+    "about": {
+      "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+      "cvLabel": "[ Télécharger le CV ]",
+      "cv": {
+        "$media": "cv-carole-calvez.pdf"
+      },
+      "contactTitle": "[ CONTACT ]",
+      "contactLines": [
+        {
+          "text": "[hello@bureaucarolecalvez.com](mailto:hello@bureaucarolecalvez.com)"
+        },
+        {
+          "text": "[@bureaucarolecalvez](https://www.instagram.com/bureaucarolecalvez)"
+        },
+        {
+          "text": "Le JAD – Jardin des Métiers d’Art et du Design. 6 Grande Rue, 92310 Sèvres."
+        }
+      ],
+      "latestProjectsTitle": "[ DERNIERS PROJETS ]",
+      "latestProjects": [
+        {
+          "$project": "la-villa-savoye"
+        },
+        {
+          "$project": "la-demeure-de-ronsar"
+        },
+        {
+          "$project": "la-momification-egyptienne"
+        },
+        {
+          "$project": "le-plateosaure"
+        }
+      ],
+      "lists": [
+        {
+          "title": "[ CONFÉRENCES RÉCENTES ]",
+          "entries": [
+            {
+              "text": "*Horizons, expériences de la matière,* JAD"
+            },
+            {
+              "text": "Milano Design Week I Labò, Milan"
+            },
+            {
+              "text": "*Palimpsests, Aphorisms & Protocols,* Galerie MFC"
+            },
+            {
+              "text": "Milano Design Week I Labò, Milan"
+            },
+            {
+              "text": "*Horizons, expériences de la matière,* JAD"
+            }
+          ]
+        },
+        {
+          "title": "[ RÉCOMPENSES ]",
+          "entries": [
+            {
+              "text": "*Horizons, expériences de la matière,* JAD"
+            },
+            {
+              "text": "Milano Design Week I Labò, Milan"
+            },
+            {
+              "text": "*Palimpsests, Aphorisms & Protocols,* Galerie MFC"
+            },
+            {
+              "text": "Milano Design Week I Labò, Milan"
+            },
+            {
+              "text": "*Horizons, expériences de la matière,* JAD"
+            }
+          ]
+        },
+        {
+          "title": "[ EXPOSITIONS ]",
+          "entries": [
+            {
+              "text": "*Horizons, expériences de la matière,* JAD"
+            },
+            {
+              "text": "Milano Design Week I Labò, Milan"
+            },
+            {
+              "text": "*Palimpsests, Aphorisms & Protocols,* Galerie MFC"
+            },
+            {
+              "text": "Milano Design Week I Labò, Milan"
+            },
+            {
+              "text": "*Horizons, expériences de la matière,* JAD"
+            }
+          ]
+        }
+      ]
+    },
+    "announcement": {
+      "enabled": true,
+      "kicker": "Prochainement",
+      "text": "Découvrez les peintures de Yu Nishimura à travers une expérience sensorielle. [S’inscrire](https://www.lafayetteanticipations.com)",
+      "details": "Lafayette Anticipations,\n9 Rue du Plâtre, 75004 Paris"
+    },
+    "home-page": {
+      "seo": {
+        "metaTitle": "Accueil",
+        "metaDescription": "Pour Carole Calvez, l’odeur est un médium vivant qui accompagne objet, espace, geste, mémoire et histoires.",
+        "shareImage": {
+          "$media": "fleur-verte-floue.jpg"
+        }
+      },
+      "blocks": [
+        {
+          "__component": "home.hero",
+          "title": "Recherche, Création et Scénographie olfactive",
+          "images": [
+            {
+              "$media": "laboratoire-flacons.jpg",
+              "alt": "Flacons et pipettes sur la paillasse du laboratoire"
+            },
+            {
+              "$media": "fleur-verte-floue.jpg",
+              "alt": "Fleur blanche photographiée en mouvement sur fond vert"
+            }
+          ]
+        },
+        {
+          "__component": "home.main-description",
+          "text": "Pour Carole Calvez, l’odeur est un médium vivant qui accompagne objet, espace, geste, mémoire et histoires. Celle que l’on qualifie de Nez des musées explore l’invisible pour la culture, la science et le design en matérialisant l’impalpable : l’haleine d’un dinosaure, l’odeur d’une courbe, celle du bonheur."
+        },
+        {
+          "__component": "home.projects",
+          "navTitle": "Laboratoire de recherche",
+          "intro": "Le Bureau CC est un laboratoire de recherche, d’expérimentation et de création dédié à l’odeur, qui...",
+          "items": [
+            {
+              "title": "[ EXPLORER DES RESSOURCES\nAUTANT HISTORIQUES ET SCIENTIFIQUES QUE POÉTIQUES ]",
+              "text": "Comment habiller un lieu par l’odeur ? Constituer un patrimoine olfactif autour d’un paysage ou d’un savoir-faire ? Faire dialoguer l’odeur avec la couleur et la matière ? Donner à ressentir une oeuvre à un public en situation de handicap ? Raconter une absence, un son, un souvenir, un concept ? Comment créer l’odeur de ce qui n’en a pas, ou recréer la mémoire olfactive de ce qui n’est plus ?"
+            },
+            {
+              "title": "[ COMPOSER\nDES ODEURS SUR-MESURE ]",
+              "text": "Comment habiller un lieu par l’odeur ? Constituer un patrimoine olfactif autour d’un paysage ou d’un savoir-faire ? Faire dialoguer l’odeur avec la couleur et la matière ? Donner à ressentir une oeuvre à un public en situation de handicap ? Raconter une absence, un son, un souvenir, un concept ? Comment créer l’odeur de ce qui n’en a pas, ou recréer la mémoire olfactive de ce qui n’est plus ? Comment habiller un lieu par l’odeur ? Constituer un patrimoine olfactif autour d’un paysage ou d’un savoir-faire ? Faire dialoguer l’odeur avec la couleur et la matière ? Donner à ressentir une oeuvre à un public en situation de handicap ? Raconter une absence, un son, un souvenir, un concept ? Comment créer l’odeur de ce qui n’en a pas, ou recréer la mémoire olfactive de ce qui n’est plus ?"
+            },
+            {
+              "title": "[ EXPLORER DES RESSOURCES\nAUTANT HISTORIQUES ET SCIENTIFIQUES QUE POÉTIQUES ]",
+              "text": "Comment habiller un lieu par l’odeur ? Constituer un patrimoine olfactif autour d’un paysage ou d’un savoir-faire ? Faire dialoguer l’odeur avec la couleur et la matière ? Donner à ressentir une oeuvre à un public en situation de handicap ? Raconter une absence, un son, un souvenir, un concept ? Comment créer l’odeur de ce qui n’en a pas, ou recréer la mémoire olfactive de ce qui n’est plus ?"
+            },
+            {
+              "title": "[ COMPOSER\nDES ODEURS SUR-MESURE ]",
+              "text": "Comment habiller un lieu par l’odeur ? Constituer un patrimoine olfactif autour d’un paysage ou d’un savoir-faire ? Faire dialoguer l’odeur avec la couleur et la matière ? Donner à ressentir une oeuvre à un public en situation de handicap ? Raconter une absence, un son, un souvenir, un concept ? Comment créer l’odeur de ce qui n’en a pas, ou recréer la mémoire olfactive de ce qui n’est plus ? Donner à ressentir une oeuvre à un public en situation de handicap ? Raconter une absence, un son, un souvenir, un concept ? Comment créer l’odeur de ce qui n’en a pas, ou recréer la mémoire olfactive de ce qui n’est plus ?"
+            }
+          ],
+          "link": {
+            "label": "Tout voir",
+            "url": "/laboratoire"
+          },
+          "figure": {
+            "image": {
+              "$media": "verres-cristal.jpg"
+            },
+            "caption": "Légende de l’image, lorem ipsum doloreum"
+          }
+        },
+        {
+          "__component": "home.image-caption",
+          "navTitle": "Un regard curatorial",
+          "figure": {
+            "image": {
+              "$media": "tourbillon-fleurs.jpg"
+            },
+            "caption": "Légende de l’image, lorem ipsum doloreum"
+          },
+          "text": "Par l’alchimie qui lie l’odeur au paysage, à la couleur et à la matière, Carole Calvez développe un regard curatorial poétique et technique, et scénarise des expériences immersives en collaboration avec institutions, artistes, chercheurs et marques."
+        },
+        {
+          "__component": "home.triptych",
+          "navTitle": "Tryptique fondateur",
+          "intro": "La rigueur scientifique et l’approche poétique et plastique de Carole Calvez, Parfumeure et Designer d’odeurs, s’enracinent dans un triptyque fondateur de son parcours et de la rencontre avec leurs acteurs.",
+          "columns": [
+            {
+              "heading": "[ CULTURE ET PATRIMOINE ]",
+              "image": {
+                "$media": "laboratoire-flacons.jpg"
+              },
+              "label": "Transmettre",
+              "title": "L’odeur comme médium d’incarnation.",
+              "description": "Scénographies d’exposition, muséographies et dispositifs de médiation immersifs",
+              "partnersLabel": "En dialogue avec",
+              "partners": "Institutions culturelles, commissaires d’exposition et scénographes."
+            },
+            {
+              "heading": "[ SCIENCE ET HISTOIRE ]",
+              "image": {
+                "$media": "fleur-hellebore.jpg"
+              },
+              "label": "Préserver",
+              "title": "L’odeur comme médium de documentation",
+              "description": "Reconstitutions historiques et archéologiques, études olfactives et protocoles de recherche académique.",
+              "partnersLabel": "En dialogue avec",
+              "partners": "Institutions scientifiques, chercheurs, historiens et archéologues."
+            },
+            {
+              "heading": "[ ART ET DESIGN ]",
+              "image": {
+                "$media": "verrerie-noir-blanc.jpg"
+              },
+              "label": "Créer",
+              "title": "L’odeur comme médium d’experimentation",
+              "description": "Co-création d’objets, installations artistiques, performances et recherches conceptuelles ou plastiques",
+              "partnersLabel": "En dialogue avec",
+              "partners": "Artistes, designers, architectes et artisans."
+            }
+          ]
+        },
+        {
+          "__component": "home.image-text",
+          "navTitle": "Territoires d’expression",
+          "figure": {
+            "image": {
+              "$media": "cylindre-verre.jpg"
+            },
+            "caption": "Légende de l’image, lorem ipsum doloreum"
+          },
+          "text": "Cette approche s’étend aujourd’hui à de nouveaux territoires : les espaces de vie, d’accueil et de soin (Architecture, Hospitalité, Care Design), ainsi que les projets d’exception pour des Maisons, fondations et marques (identités olfactives, éditions limitées, scénographies d’événements). Elle mène également des explorations artistiques libres autour de l’odeur. Ses créations ont notamment été exposées à la *Milano Design Week* et *Art Basel*."
+        },
+        {
+          "__component": "home.central-images",
+          "figures": [
+            {
+              "image": {
+                "$media": "chrysanthemes-flou.jpg"
+              },
+              "caption": "Légende de l’image, lorem ipsum doloreum"
+            }
+          ]
+        },
+        {
+          "__component": "home.references-index",
+          "navTitle": "Index de références",
+          "title": "INDEX DES RÉFÉRENCES (PROJETS & RECHERCHES)",
+          "subtitle": "Une sélection de cas d’étude documentés et l’historique",
+          "projects": [
+            {
+              "$project": "la-villa-savoye"
+            },
+            {
+              "$project": "la-demeure-de-ronsar"
+            },
+            {
+              "$project": "la-momification-egyptienne"
+            },
+            {
+              "$project": "le-plateosaure"
+            }
+          ],
+          "link": {
+            "label": "Tout voir",
+            "url": "/projets"
+          }
+        },
+        {
+          "__component": "home.small-image",
+          "figure": {
+            "image": {
+              "$media": "petales-orange-ciel.jpg"
+            },
+            "caption": "Légende de l’image, lorem ipsum doloreum"
+          }
+        },
+        {
+          "__component": "home.interventions-index",
+          "navTitle": "Conférences et enseignement",
+          "title": "INDEX DES INTERVENTIONS (CONFÉRENCES & ENSEIGNEMENT)",
+          "subtitle": "Un aperçu des interventions, conférences, formations et ateliers",
+          "conferences": [
+            {
+              "$conference": "le-design-a-fleur-de-sens"
+            },
+            {
+              "$conference": "les-nouveaux-codes-de-l-hospitalite"
+            },
+            {
+              "$conference": "la-villa-par-les-sens"
+            },
+            {
+              "$conference": "reinventer-la-visite-guidee"
+            },
+            {
+              "$conference": "la-villa-par-les-sens-2"
+            },
+            {
+              "$conference": "reinventer-la-visite-guidee-2"
+            }
+          ],
+          "link": {
+            "label": "Tout voir",
+            "url": "/conferences"
+          }
+        }
+      ]
+    },
+    "laboratory": {
+      "title": "Le laboratoire",
+      "seo": {
+        "metaTitle": "Le laboratoire",
+        "metaDescription": "Le Bureau CC est un laboratoire de recherche, d’expérimentation et de création dédié à l’odeur.",
+        "shareImage": {
+          "$media": "laboratoire-flacons.jpg"
+        }
+      },
+      "blocks": [
+        {
+          "__component": "laboratory.intro",
+          "text": "Le Bureau CC est un laboratoire de recherche, d’expérimentation et de création dédié à l’odeur, qui..."
+        },
+        {
+          "__component": "laboratory.axes",
+          "axes": [
+            {
+              "image": {
+                "$media": "fleur-hellebore.jpg",
+                "alt": "Fleur d’hellébore photographiée en gros plan"
+              },
+              "title": "[ S’interroge sur le pouvoir\nsensoriel de l’odeur ]",
+              "text": "Comment habiller un lieu par l’odeur ? Constituer un patrimoine olfactif autour d’un paysage ou d’un savoir-faire ? Faire dialoguer l’odeur avec la couleur et la matière ? Donner à ressentir une oeuvre à un public en situation de handicap ? Raconter une absence, un son, un souvenir, un concept ? Comment créer l’odeur de ce qui n’en a pas, ou recréer la mémoire olfactive de ce qui n’est plus ?"
+            },
+            {
+              "image": {
+                "$media": "verres-cristal.jpg",
+                "alt": "Verres en cristal sous une lumière bleutée"
+              },
+              "title": "[ Explore des ressources autant\nhistoriques et scientifiques\nque poétiques ]",
+              "text": "Contenus scientifiques, analyses sensorielles, études historiques ou archéologiques, témoignages, textes littéraires, échantillons de terrain, dégustations, entretiens, formes, architectures, couleurs, émotions, sensations…"
+            },
+            {
+              "image": {
+                "$media": "exposition-visiteurs.jpg",
+                "alt": "Visiteurs dans une exposition olfactive"
+              },
+              "title": "[ Croise les regards\net les expertises ]",
+              "text": "Un travail mené en association avec des scientifiques, historiens, artistes, oenologues, architectes, scénographes, philosophes, designers, restaurateurs, ergothérapeutes, conservateurs, commissaires d’exposition, chimistes, archéologues, muséologues, neurobiologistes, anthropologues, compositeurs…"
+            },
+            {
+              "image": {
+                "$media": "verrerie-noir-blanc.jpg",
+                "alt": "Verrerie de laboratoire en noir et blanc"
+              },
+              "title": "[ Compose des odeurs\nsur-mesure ]",
+              "text": "De la plus abstraite à la plus figurative : l’odeur du toucher de la craie, du bruit des racines, d’un cépage oublié, de la chambre d’un poète, d’une superstition maritime, du silence du blanc, des bords de Loire, d’un avion, de la momification, de l’haleine du Platéosaure, des ateliers du Mobilier National, du four à bois des Jeux Olympiques..."
+            },
+            {
+              "image": {
+                "$media": "installation-manteau.jpg",
+                "alt": "Installation olfactive autour d’un manteau suspendu"
+              },
+              "title": "[ Met en récit\net en espace ]",
+              "text": "En imaginant des scénarios pour donner vie aux odeurs au contact des publics, sous forme d’expériences multisensorielles, d’installations immersives, de parcours scénographiques, de malles sensorielles, d’objets, d’expositions ou d’événements."
+            },
+            {
+              "image": {
+                "$media": "portfolio-gants.jpg",
+                "alt": "Gants et échantillons de matériaux"
+              },
+              "title": "[ Développe une matériauthèque\ntechnique ]",
+              "text": "Dédiée à l’élaboration de dispositifs de diffusion sur-mesure et innovants, pour apporter du conseil et des réponses techniques adaptées à chaque projet."
+            },
+            {
+              "image": {
+                "$media": "fleur-orange-abstraite.jpg",
+                "alt": "Fleur orange en mouvement"
+              },
+              "title": "[ Accompagne la réflexion\nsur les mots ]",
+              "text": "Comment parler des odeurs, les décrire et les raconter ? Un engagement qui se prolonge par du conseil éditorial, de la formation et l’animation de médiations."
+            }
+          ],
+          "figure": {
+            "image": {
+              "$media": "petales-orange-ciel.jpg"
+            },
+            "caption": "Portrait de Carole Calvez"
+          }
+        }
+      ],
+      "relatedTitle": "Autres réalisations",
+      "relatedProjects": [
+        {
+          "$project": "la-villa-savoye"
+        },
+        {
+          "$project": "la-demeure-de-ronsar"
+        },
+        {
+          "$project": "la-momification-egyptienne"
+        },
+        {
+          "$project": "le-plateosaure"
+        }
+      ]
+    },
+    "projects-page": {
+      "indexTitle": "INDEX DES RÉALISATIONS",
+      "title": "INDEX DES RÉFÉRENCES",
+      "subtitle": "(PROJETS & RECHERCHES)",
+      "viewLabel": "Voir",
+      "seo": {
+        "metaTitle": "Réalisations",
+        "metaDescription": "Index des réalisations du Bureau Carole Calvez : créations de parfum, installations olfactives et recherches."
+      }
+    },
+    "conferences-page": {
+      "title": "INDEX DES INTERVENTIONS (CONFÉRENCES & ENSEIGNEMENT)"
+    }
+  }
+}

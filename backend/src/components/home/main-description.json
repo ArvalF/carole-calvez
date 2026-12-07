@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_home_main_descriptions",
+  "info": {
+    "displayName": "Texte d’introduction",
+    "icon": "quote"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "richtext",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "labels": {
+    "close": "Close ×",
+    "openMenu": "Open menu",
+    "mainNavigation": "Main navigation",
+    "sectionIndex": "Page contents",
+    "newsletterEmail": "Email address",
+    "newsletterSuccess": "Thank you, you are now subscribed.",
+    "newsletterError": "Invalid email address.",
+    "toggleOpen": "Show details",
+    "toggleClose": "Hide details",
+    "newTab": "(new tab)",
+    "about": "About",
+    "languageSwitch": "Site language"
+  },
+  "pages": {
+    "home": "Home"
+  },
+  "errors": {
+    "notFoundTitle": "Page not found",
+    "errorTitle": "Error",
+    "notFound": "This page does not exist.",
+    "generic": "Something went wrong.",
+    "backHome": "[ Back to home ↗ ]"
+  }
+}

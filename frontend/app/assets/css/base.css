@@ -1,0 +1,60 @@
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-default text-default font-serif text-body antialiased;
+  }
+
+  :focus-visible {
+    outline: 1px solid var(--ui-text);
+    outline-offset: 2px;
+  }
+}
+
+/* Contenu Markdown issu de Strapi : on ne garde que l'italique / le gras / les liens */
+@layer components {
+  .rich-text :where(p + p) {
+    margin-top: 1lh;
+  }
+
+  .rich-text :where(em) {
+    font-style: italic;
+  }
+
+  /* Liens soulignés (pop-up, textes courants) — les listes de la modale À propos restent sans soulignement */
+  .rich-text-links :where(a) {
+    text-decoration: underline;
+    text-underline-position: from-font;
+  }
+}
+
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.3s var(--ease-soft);
+}
+
+.page-enter-from,
+.page-leave-to {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@layer base {
+  /* Soulignements fins comme sur la maquette (« En dialogue avec », liens) */
+  .underline,
+  a.underline {
+    text-underline-position: from-font;
+  }
+}

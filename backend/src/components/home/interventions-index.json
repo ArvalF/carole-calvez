@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_home_interventions_indexs",
+  "info": {
+    "displayName": "Index des conférences",
+    "icon": "archive"
+  },
+  "options": {},
+  "attributes": {
+    "navTitle": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "conferences": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::conference.conference"
+    },
+    "link": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.link"
+    }
+  }
+}

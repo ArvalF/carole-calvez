@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_about_lists",
+  "info": {
+    "displayName": "Liste",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "entries": {
+      "type": "component",
+      "repeatable": true,
+      "component": "about.entry"
+    }
+  }
+}

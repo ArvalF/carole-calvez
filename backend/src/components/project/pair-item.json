@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_project_pair_items",
+  "info": {
+    "displayName": "Image de la paire",
+    "icon": "picture"
+  },
+  "options": {},
+  "attributes": {
+    "figure": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.figure",
+      "required": true
+    },
+    "format": {
+      "type": "enumeration",
+      "enum": [
+        "landscape",
+        "portrait"
+      ],
+      "default": "landscape",
+      "required": true
+    }
+  }
+}

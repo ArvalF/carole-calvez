@@ -1,0 +1,106 @@
+# Carole
+
+Site vitrine : **Strapi 5** (CMS headless) + **Nuxt 4** (front) + **Tailwind CSS 4**.
+
+```
+carole/
+├── backend/    Strapi 5.64 (TypeScript, SQLite en dev) → http://localhost:1337
+└── frontend/   Nuxt 4.7 + Tailwind 4 (plugin Vite)    → http://localhost:3000
+```
+
+## Prérequis
+
+- Node **24 LTS** (Nuxt 4.7 exige `^22.22.3 || ^24.15.0`) — un `.nvmrc` est fourni : `nvm use`
+
+## Installation
+
+```bash
+nvm use
+npm run install:all
+```
+
+> npm 11 ne lance pas automatiquement certains scripts d'installation. Si Strapi plante au
+> démarrage à cause de `better-sqlite3`, lancer : `npm --prefix backend rebuild better-sqlite3`.
+
+## Développement
+
+```bash
+npm run dev            # lance Strapi + Nuxt en parallèle
+npm run dev:backend    # Strapi seul
+npm run dev:frontend   # Nuxt seul
+```
+
+Au démarrage, Strapi (`backend/src/bootstrap/`) :
+- donne au rôle **Public** l'accès en lecture à tous les types ci-dessous (`permissions.ts`) ;
+- pose les libellés français et les aides de saisie de l'admin (`admin-config.ts`) — seuls les libellés
+  non personnalisés sont touchés, les réglages faits via « Configurer la vue » sont conservés ;
+- importe **une seule fois** le contenu de maquette en FR et EN (`seed.ts`, données `backend/database/seed/content*.json`
+  et images `backend/database/seed/files/`) si aucun projet n'existe. `SEED_FORCE=true` pour le rejouer,
+  `SEED_RESET=true` pour **tout supprimer** puis réimporter (à ne lancer qu'une fois, sur une base de dev).
+
+Créer ensuite le compte administrateur sur http://localhost:1337/admin.
+
+### Langues (i18n)
+
+Français (langue par défaut, URL sans préfixe : `/projets`) et anglais (`/en/projets`).
+
+- **Strapi** : tous les types sont localisés (`backend/src/bootstrap/locales.ts` crée `fr` par défaut et `en`).
+  Dans l'admin, la langue se choisit en haut à droite d'une entrée ; chaque langue se publie séparément.
+  Champs communs aux deux langues : `slug`, `year`, `sortOrder`, `cover`, `enabled` (modifiés dans une langue, ils le sont dans l'autre).
+  L'import initial crée la version anglaise à partir de `backend/database/seed/content.en.json` (le non-traduit reste en français).
+- **Nuxt** : `@nuxtjs/i18n` (`strategy: prefix_except_default`). La langue est envoyée à Strapi (`locale`) par `useStrapi`,
+  lue sur la route de la page. Libellés d'interface : `frontend/i18n/locales/{fr,en}.json`.
+  Les liens internes (navigation, markdown `[texte](/projets)`) reçoivent automatiquement le préfixe `/en` : les saisir **sans** préfixe.
+- Production : renseigner `NUXT_PUBLIC_I18N_BASE_URL` (URL du site) pour des liens `hreflang` / canonical absolus.
+
+### Accès pour la saisie
+
+Inviter chaque rédacteur via *Settings → Administration panel → Users → Invite new user* avec le rôle **Editor**.
+Le contenu modifié n'apparaît sur le site qu'une fois **publié** (bouton *Publish*).
+
+## Contenu
+
+| Strapi | Type | Admin | Page Nuxt |
+|---|---|---|---|
+| `global` | single type | Paramètres du site | en-tête, menu, pied de page |
+| `about` | single type | À propos | modale « À propos » |
+| `announcement` | single type | Annonce | pop-up d'annonce |
+| `home-page` | single type (blocs `home.*`) | Page d'accueil | `/` |
+| `laboratory` | single type (blocs `laboratory.*`) | Page Laboratoire | `/laboratoire` |
+| `projects-page` | single type | Page Réalisations | `/projets` (textes) |
+| `conferences-page` | single type | Page Conférences | `/conferences` (textes) |
+| `project` | collection (blocs `project.*`) | Projet | `/projets`, `/projets/[slug]` |
+| `conference` | collection | Conférence | `/conferences` |
+
+Composants : `shared.*` (link, figure, seo), `layout.*` (nav-item, credit), `about.*`, `home.*`, `project.*`, `laboratory.*`
+(`backend/src/components/`), calqués sur les types de `frontend/shared/types/`.
+Projets et conférences s'ordonnent par glisser-déposer (champ `sortOrder`, plugin `sortable-entries`) ; le front trie par `sortOrder` puis `year`.
+
+Pour exposer un nouveau type au front : l'ajouter dans `backend/src/bootstrap/permissions.ts`
+et dans la liste blanche `frontend/server/utils/cms-endpoints.ts`.
+
+## Configuration
+
+- `backend/.env` (généré, non versionné) — modèle : `backend/.env.example`
+- `frontend/.env` — modèle commenté : `frontend/.env.example`
+  - `NUXT_STRAPI_MOCK=true` (défaut) : le front sert les fixtures de `frontend/server/mocks` au lieu d'appeler Strapi ;
+    `false` pour lire Strapi (réglage actuel de `frontend/.env`)
+  - `NUXT_STRAPI_URL`, `NUXT_STRAPI_TOKEN` (serveur uniquement), `NUXT_PUBLIC_CMS_URL` (médias `/uploads`)
+
+## Front
+
+Pages : `/` (home en dynamic zone), `/projets`, `/projets/[slug]`, `/conferences`, `/laboratoire`.
+« À propos » est une modale (pas une page) ouverte depuis la navigation ; la pop-up d'annonce s'affiche une fois par session.
+
+- **Accès CMS** : toujours via le proxy Nitro `server/api/cms/[...path].get.ts` (liste blanche `server/utils/cms-endpoints.ts`, cache 60 s)
+  et les composables `useStrapiSingle` / `useStrapiCollection` / `useStrapiBySlug` (`app/composables/useStrapi.ts`).
+- **Cache** : pages (`swr: 60`) en production uniquement ; en dev le proxy CMS et les pages ne sont pas mis en cache.
+- **Types Strapi attendus** : `frontend/shared/types/` (`strapi.ts` génériques, `global.ts` global/about/announcement,
+  `content.ts` projects/conferences, `blocks.ts` blocs `home.*`, `project.ts`, `laboratory.ts`, `projects-page.ts`, `conferences.ts`).
+- **Mocks** : `frontend/server/mocks/` (même format de réponse que Strapi 5), images dans `frontend/public/mock/uploads`.
+- **Dynamic zones** : registres `app/utils/strapi-blocks.ts` (home), `project-blocks.ts`, `laboratory-blocks.ts`, rendus par `<StrapiBlocks>`.
+- **Images** : `<StrapiImage>` + `useStrapiMedia()` (formats Strapi lus dynamiquement, `srcset`, repli sur l'original).
+- **Thème** : `app/assets/css/tokens.css` (+ `tokens-<page>.css`), relevés sur la maquette Figma (desktop 1512 / mobile 402, bascule `lg`).
+- **Polices** : EB Garamond (Google, via `@nuxt/fonts`). ABC Areal, ABC Gramercy Display et Swiss 721 Extended sont sous licence :
+  déposer les `.woff2` dans `frontend/public/fonts/` pour remplacer les polices de repli.
+- `app/plugins/markdown.ts` : `$md` / `$mdInline` (HTML brut désactivé).

@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_project_covers",
+  "info": {
+    "displayName": "Image d’ouverture",
+    "icon": "landscape"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "required": true
+    },
+    "format": {
+      "type": "enumeration",
+      "enum": [
+        "landscape",
+        "portrait"
+      ],
+      "default": "landscape",
+      "required": true
+    }
+  }
+}

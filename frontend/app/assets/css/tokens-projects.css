@@ -1,0 +1,9 @@
+/* Tokens propres à la page projects (relevés sur la maquette). Mêmes conventions que tokens.css. */
+@theme static {
+  --text-project-numeral: 0.625rem;   --text-project-numeral--line-height: 1.0625rem; /* 10/17 « [ I ] » */
+  --text-project-title-sm: 2.5rem;    --text-project-title-sm--line-height: 2.6875rem; /* 40/43 titre mobile */
+  --text-project-title: 2.5rem;       --text-project-title--line-height: 4.375rem;     /* 40/70 titre desktop */
+
+  --container-project-cover: 36.3125rem;  /* 581 image de couverture desktop */
+  --container-project-text: 23.875rem;    /* 382 extrait desktop (largeur mini de la colonne texte) */
+}

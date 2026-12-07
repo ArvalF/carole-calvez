@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./tokens-projects.css";
+@import "./tokens-project-detail.css";
+@import "./tokens-conferences.css";
+@import "./tokens-laboratory.css";
+@import "./base.css";

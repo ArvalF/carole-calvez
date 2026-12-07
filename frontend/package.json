@@ -1,0 +1,43 @@
+{
+  "name": "carole-frontend",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "test": "echo \"Aucun test pour le moment\""
+  },
+  "dependencies": {
+    "@nuxt/fonts": "^1.2.2",
+    "@nuxtjs/i18n": "^10.7.0",
+    "@vueuse/integrations": "^15.1.0",
+    "@vueuse/nuxt": "^15.1.0",
+    "focus-trap": "^8.2.6",
+    "markdown-it": "^14.1.1",
+    "nuxt": "^4.7.0",
+    "qs": "^6.17.1",
+    "tailwind-variants": "^4.1.0",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.17.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/markdown-it": "^14.1.2",
+    "@types/qs": "^6.15.1",
+    "eslint": "^10.16.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.3.14"
+  },
+  "engines": {
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
+  }
+}

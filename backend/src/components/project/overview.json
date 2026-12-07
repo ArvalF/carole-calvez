@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_project_overviews",
+  "info": {
+    "displayName": "Présentation",
+    "icon": "file"
+  },
+  "options": {},
+  "attributes": {
+    "contextLabel": {
+      "type": "string",
+      "default": "Contexte",
+      "required": true
+    },
+    "context": {
+      "type": "richtext",
+      "required": true
+    },
+    "figures": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.figure"
+    },
+    "creationsLabel": {
+      "type": "string",
+      "default": "Réalisations olfactives"
+    },
+    "creations": {
+      "type": "component",
+      "repeatable": true,
+      "component": "project.creation"
+    },
+    "facts": {
+      "type": "component",
+      "repeatable": true,
+      "component": "project.fact"
+    }
+  }
+}

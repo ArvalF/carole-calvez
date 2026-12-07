@@ -1,0 +1,163 @@
+/*
+ * Charte graphique — Bureau Carole Calvez.
+ * Toutes les valeurs (polices, tailles, couleurs, marges, largeurs) sont relevées
+ * sur la maquette Figma (desktop 1512px, mobile 402px). Modifier ici, jamais dans les composants.
+ */
+
+/* ---------- 1. Tokens bruts ---------- */
+@theme static {
+  /* Polices — ABC Areal, ABC Gramercy Display et Swiss 721 Extended sont des fontes sous licence :
+     déposer les fichiers .woff2 dans public/fonts/ (détectés par @nuxt/fonts), sinon repli. */
+  --font-serif: "EB Garamond", ui-serif, Georgia, serif;
+  --font-sans: "ABC Areal", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "ABC Gramercy Display", "EB Garamond", ui-serif, Georgia, serif;
+  --font-logo: "Swiss 721 Extended", "Helvetica Neue", Arial, sans-serif;
+
+  /* Couleurs */
+  --color-paper: #ffffff;
+  --color-ink: #000000;
+  --color-ink-muted: rgb(0 0 0 / 0.5);
+  --color-ink-dimmed: rgb(0 0 0 / 0.2);
+  --color-ink-faint: rgb(0 0 0 / 0.25);
+  --color-sage: #7e9c20;
+  --color-marine: #214871;
+
+  /* Échelle typographique (taille / interlignage relevés sur la maquette) */
+  --text-numeral: 0.5rem;        --text-numeral--line-height: 1.125rem;   /* 8/18  chiffres romains */
+  --text-meta: 0.625rem;         --text-meta--line-height: 1.125rem;      /* 10/18 dates, étiquettes */
+  --text-link: 0.625rem;         --text-link--line-height: 0.9375rem;     /* 10/15 [ tout voir ↗ ] */
+  --text-close: 0.625rem;        --text-close--line-height: 1.0625rem;    /* 10/17 Close × */
+  --text-input: 0.6875rem;       --text-input--line-height: 1.125rem;     /* 11/18 newsletter, intertitres about */
+  --text-numeral-lg: 0.75rem;    --text-numeral-lg--line-height: 2.1875rem; /* 12/35 menu mobile */
+  --text-caption: 0.75rem;       --text-caption--line-height: 1.125rem;   /* 12/18 légendes */
+  --text-footer: 0.75rem;        --text-footer--line-height: 1rem;        /* 12/16 pied de page */
+  --text-kicker: 0.8125rem;      --text-kicker--line-height: 1.0625rem;   /* 13/17 intertitres projets */
+  --text-label: 0.8125rem;       --text-label--line-height: 1.125rem;     /* 13/18 intertitres triptyque */
+  --text-list: 0.875rem;         --text-list--line-height: 1.125rem;      /* 14/18 listes à propos */
+  --text-body: 0.9375rem;        --text-body--line-height: 1.125rem;      /* 15/18 courant desktop */
+  --text-body-tall: 0.9375rem;   --text-body-tall--line-height: 1.1875rem; /* 15/19 intertitres mobile */
+  --text-logo: 1rem;             --text-logo--line-height: 1.125rem;      /* 16 logo */
+  --text-body-lg: 1.0625rem;     --text-body-lg--line-height: 1.25rem;    /* 17/20 courant mobile */
+  --text-lead-sm: 1.125rem;      --text-lead-sm--line-height: 1.375rem;   /* 18/22 à propos, pop-up */
+  --text-lead-md: 1.4375rem;     --text-lead-md--line-height: 1.75rem;    /* 23/28 chapô mobile */
+  --text-lead: 1.875rem;         --text-lead--line-height: 2.1875rem;     /* 30/35 chapô desktop */
+  --text-title: 1.875rem;        --text-title--line-height: 1.875rem;     /* 30/30 titres interventions */
+  --text-display-sm: 2.6875rem;  --text-display-sm--line-height: 2.5rem;  /* 43/40 index mobile */
+  --text-toggle: 1.25rem;        --text-toggle--line-height: 1.0625rem;   /* 20/17 + des accordéons */
+  --text-display: 4.375rem;      --text-display--line-height: 4.375rem;   /* 70/70 index desktop */
+
+  --tracking-label: 0.0625rem;   /* 1px — TRANSMETTRE */
+
+  /* Largeurs */
+  --container-content: 67.625rem;         /* 1082 colonne de contenu desktop */
+  --container-lead: 67.5rem;              /* 1080 chapôs desktop */
+  --container-triptych: 64.375rem;        /* 1030 triptyque */
+  --container-column: 36.5625rem;         /* 585  colonne projets */
+  --container-column-text: 36.4375rem;    /* 583  paragraphes projets */
+  --container-kicker: 17.625rem;          /* 282  intertitres projets */
+  --container-image-left: 55rem;          /* 880  image à gauche */
+  --container-image-left-text: 36.375rem; /* 582  texte à droite */
+  --container-small-image: 30rem;         /* 480  petite image */
+  --container-small-image-sm: 15.8125rem; /* 253  petite image mobile */
+  --container-triptych-image-sm: 13.4375rem; /* 215 image triptyque mobile */
+  --container-mobile-text: 21.875rem;     /* 350  texte mobile */
+  --container-mobile-card: 22.4375rem;    /* 359  titres interventions mobile */
+  --container-panel: 27.3125rem;          /* 437  modales desktop */
+  --container-panel-text: 24.5rem;        /* 392  texte des modales */
+  --container-footer-form: 23.6875rem;    /* 379  newsletter */
+  --container-intervention: 17.5625rem;   /* 281  carte intervention */
+  --container-rule: 13.75rem;             /* 220  filet interventions desktop */
+  --container-rule-sm: 13.125rem;         /* 210  filet interventions mobile */
+
+  /* Espacements */
+  --spacing-gutter: 1.625rem;        /* 26  marge texte mobile */
+  --spacing-edge: 0.625rem;          /* 10  marge images/légendes mobile */
+  --spacing-header: 1.25rem;         /* 20  marge latérale de l'en-tête */
+  --spacing-column-offset: 31.3125rem; /* 501 décalage colonne projets */
+  --spacing-triptych-gap: 10.71875rem; /* 171.5 entre colonnes du triptyque */
+  --spacing-intervention-gap: 1.25rem; /* 20 entre cartes interventions */
+  --spacing-section-xs: 3.75rem;     /* 60 */
+  --spacing-section-sm: 6.875rem;    /* 110 */
+  --spacing-section-md: 8.5rem;      /* 136 */
+  --spacing-section-lg: 10.4375rem;  /* 167 */
+  --spacing-section-xl: 12.5rem;     /* 200 */
+
+  /* Mouvement */
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Marges latérales desktop */
+@media (width >= 64rem) {
+  :root {
+    --spacing-edge: 0.9375rem; /* 15 */
+  }
+}
+
+/* ---------- 2. Rôles sémantiques ---------- */
+:root {
+  --ui-bg: var(--color-paper);
+  --ui-text: var(--color-ink);
+  --ui-text-muted: var(--color-ink-muted);
+  --ui-text-dimmed: var(--color-ink-dimmed);
+  --ui-text-faint: var(--color-ink-faint);
+  --ui-text-inverted: var(--color-paper);
+  --ui-border: var(--color-ink);
+  --ui-accent-project: var(--color-sage);
+  --ui-accent-talk: var(--color-marine);
+  --ui-overlay-blur: 8px;
+}
+
+@utility text-default { color: var(--ui-text); }
+@utility text-muted { color: var(--ui-text-muted); }
+@utility text-dimmed { color: var(--ui-text-dimmed); }
+@utility text-faint { color: var(--ui-text-faint); }
+@utility text-inverted { color: var(--ui-text-inverted); }
+@utility text-accent-project { color: var(--ui-accent-project); }
+@utility text-accent-talk { color: var(--ui-accent-talk); }
+@utility bg-default { background-color: var(--ui-bg); }
+@utility border-default { border-color: var(--ui-border); }
+@utility border-accent-talk { border-color: var(--ui-accent-talk); }
+@utility backdrop-overlay { backdrop-filter: blur(var(--ui-overlay-blur)); }
+
+/* Espacements complémentaires (en-tête, pied de page, modales) */
+@theme static {
+  --spacing-header-top: 2.75rem;      /* 44  première ligne de l'en-tête desktop */
+  --spacing-header-top-sm: 1.625rem;  /* 26  logo mobile / logo des modales */
+  --spacing-nav: 0.6875rem;           /* 11  entre liens de navigation */
+  --spacing-social: 0.9375rem;        /* 15  entre réseaux sociaux */
+  --spacing-credits: 0.8125rem;       /* 13  entre crédits */
+  --spacing-footer-top: 13.6875rem;   /* 219 avant le pied de page desktop */
+  --spacing-footer-top-sm: 5.3125rem; /* 85  avant le pied de page mobile */
+  --spacing-footer-x-sm: 2rem;        /* 32  marge du pied de page mobile */
+  --spacing-panel-l: 2.28125rem;      /* 36.5 marge gauche des modales desktop */
+  --spacing-panel-r: 0.5625rem;       /* 9   marge droite des modales desktop */
+  --spacing-panel-l-sm: 1.375rem;     /* 22  marge gauche des modales mobile */
+  --spacing-panel-r-sm: 0.75rem;      /* 12  marge droite des modales mobile */
+  --spacing-panel-inset-sm: 1.5625rem; /* 25 marge latérale de la modale mobile */
+  --spacing-numeral: 1.4375rem;       /* 23  colonne des chiffres romains */
+}
+
+@utility max-h-panel { max-height: calc(100svh - 2.25rem); }
+
+/* Formats d'images relevés sur la maquette */
+@theme static {
+  --aspect-projects: 585 / 402;
+  --aspect-image-caption: 1082 / 758;
+  --aspect-image-caption-sm: 402 / 277;
+  --aspect-triptych: 229 / 292;
+  --aspect-image-left: 880 / 1007;
+  --aspect-image-left-sm: 402 / 735;
+  --aspect-central: 1489 / 866;
+  --aspect-central-sm: 406 / 285;
+
+  --container-interventions: 74rem;  /* 1184 grille de 4 cartes de 281 + 3 × 20 */
+  --spacing-central: 0.625rem;       /* 10 marge de l'image centrale desktop */
+}
+
+/* Aligne un élément sur le bord gauche de la colonne de contenu tout en le laissant déborder à droite */
+@utility pl-content {
+  padding-left: max(var(--spacing-edge), calc((100% - var(--container-content)) / 2));
+}
+
+/* Une ligne vide (interligne courant) */
+@utility mt-lh { margin-top: 1lh; }

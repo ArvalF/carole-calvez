@@ -1,0 +1,55 @@
+/* Tokens propres à la page project-detail (relevés sur la maquette). Mêmes conventions que tokens.css. */
+@theme static {
+  /* Couleurs */
+  --color-blush: #ed90cb;                 /* titre au survol des vignettes « autres réalisations » */
+
+  /* Typographie */
+  --text-project-title-sm: 3.125rem;      --text-project-title-sm--line-height: 3.4375rem; /* 50/55 titre mobile */
+  --text-project-lead: 1.5rem;            --text-project-lead--line-height: 2.0625rem;     /* 24/33 contexte desktop */
+  --text-project-lead-sm: 1.5rem;         --text-project-lead-sm--line-height: 1.625rem;   /* 24/26 contexte mobile */
+  --text-project-label: 0.625rem;         --text-project-label--line-height: 1.0625rem;    /* 10/17 [ SUJET D'ÉTUDE ] desktop */
+  --text-card-title: 3.4375rem;           --text-card-title--line-height: 3.8125rem;       /* 55/61 titre sur vignette */
+
+  /* Largeurs */
+  --container-project-context: 50.6875rem; /* 811 texte de contexte */
+  --container-project-fact: 30.125rem;     /* 482 colonne des fiches */
+  --container-project-figure: 17.5rem;     /* 280 images du contexte */
+  --container-project-creation: 11.25rem;  /* 180 colonne d'une réalisation olfactive */
+  --container-project-portrait: 41.96875rem; /* 671.5 image d'ouverture portrait */
+  --container-project-pair: 33.3125rem;    /* 533 image d'une paire */
+  --container-related-card: 17.5rem;       /* 280 vignette autres réalisations */
+  --container-related-card-sm: 19.625rem;  /* 314 vignette mobile */
+
+  /* Espacements */
+  --spacing-project-top: 12.6875rem;       /* 203 haut du titre desktop */
+  --spacing-project-top-sm: 9.5rem;        /* 152 haut du titre mobile */
+  --spacing-project-pair-gap: 1.125rem;    /* 18 entre les deux images d'une paire */
+  --spacing-related-gap: 1.3125rem;        /* 21 entre vignettes desktop */
+  --spacing-related-top: 13.125rem;        /* 210 avant « autres réalisations » desktop */
+
+  /* Formats d'images */
+  --aspect-project-cover: 1482 / 858;
+  --aspect-project-cover-portrait: 671.5 / 855.2;
+  --aspect-project-cover-sm: 402 / 514;
+  --aspect-project-figure: 280 / 349.75;
+  --aspect-project-figure-sm: 382 / 477;
+  --aspect-project-wide: 1082 / 637.5;
+  --aspect-project-wide-sm: 382 / 229.4;
+  --aspect-project-tall: 1084 / 1354;
+  --aspect-project-pair-landscape: 533 / 448;
+  --aspect-project-pair-portrait: 533 / 666;
+  --aspect-related-card: 280 / 358.75;
+}
+
+@utility text-blush { color: var(--color-blush); }
+
+/* Colonne principale (contexte, images, réalisations) + colonne des fiches (x = 915 sur 1512) */
+@utility grid-project-overview {
+  grid-template-columns: minmax(0, 56.25rem) minmax(0, var(--container-project-fact));
+  grid-template-rows: auto auto 1fr;
+}
+
+/* Défilement horizontal sans barre visible (bande « autres réalisations » mobile) */
+@utility scrollbar-none {
+  scrollbar-width: none;
+}

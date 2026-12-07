@@ -1,0 +1,19 @@
+/* Tokens propres à la page laboratory (relevés sur la maquette). Mêmes conventions que tokens.css. */
+@theme static {
+  /* Phrase d'introduction desktop : bloc de 1144 × 450 à 58px du haut, texte centré verticalement */
+  --container-lab-intro: 71.5rem;        /* 1144 */
+  --spacing-lab-intro-h: 28.125rem;      /* 450 hauteur du bloc d'introduction */
+  --spacing-lab-intro-h-sm: 8.75rem;     /* 140 hauteur du bloc d'introduction mobile */
+
+  /* Grille des axes de recherche : 2 colonnes de 480.8 séparées de 20.5 (982.5 au total, centrée) */
+  --container-lab-grid: 61.40625rem;     /* 982.5 */
+  --spacing-lab-col-gap: 1.28125rem;     /* 20.5 */
+  --aspect-lab-axis: 480 / 698;          /* image d'axe desktop */
+  --aspect-lab-axis-sm: 349 / 439;       /* image d'axe mobile */
+
+  /* Petite image légendée (portrait) */
+  --container-lab-portrait: 11.25rem;    /* 180 desktop */
+  --container-lab-portrait-sm: 10.75rem; /* 172 mobile */
+  --aspect-lab-portrait: 180 / 232;
+  --aspect-lab-portrait-sm: 172 / 216;
+}

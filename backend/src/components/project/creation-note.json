@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_project_creation_notes",
+  "info": {
+    "displayName": "Note",
+    "icon": "feather"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

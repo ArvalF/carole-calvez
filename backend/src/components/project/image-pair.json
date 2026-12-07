@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_project_image_pairs",
+  "info": {
+    "displayName": "Paire d’images",
+    "icon": "grid"
+  },
+  "options": {},
+  "attributes": {
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "project.pair-item",
+      "min": 2,
+      "max": 2
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "labels": {
+    "close": "Close ×",
+    "openMenu": "Ouvrir le menu",
+    "mainNavigation": "Navigation principale",
+    "sectionIndex": "Sommaire de la page",
+    "newsletterEmail": "Adresse email",
+    "newsletterSuccess": "Merci, votre inscription est enregistrée.",
+    "newsletterError": "Adresse email invalide.",
+    "toggleOpen": "Afficher le détail",
+    "toggleClose": "Masquer le détail",
+    "newTab": "(nouvel onglet)",
+    "about": "À propos",
+    "languageSwitch": "Langue du site"
+  },
+  "pages": {
+    "home": "Accueil"
+  },
+  "errors": {
+    "notFoundTitle": "Page introuvable",
+    "errorTitle": "Erreur",
+    "notFound": "Cette page n’existe pas.",
+    "generic": "Une erreur est survenue.",
+    "backHome": "[ Retour à l’accueil ↗ ]"
+  }
+}

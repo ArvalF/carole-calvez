@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_project_creations",
+  "info": {
+    "displayName": "Réalisation olfactive",
+    "icon": "magic"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "notes": {
+      "type": "component",
+      "repeatable": true,
+      "component": "project.creation-note"
+    }
+  }
+}

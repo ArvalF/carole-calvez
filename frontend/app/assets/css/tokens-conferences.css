@@ -1,0 +1,24 @@
+/* Tokens propres à la page conferences (relevés sur la maquette). Mêmes conventions que tokens.css. */
+@theme static {
+  --container-conference: 54.75rem;        /* 876 colonne des conférences desktop (filet) */
+  --container-conference-gallery: 47rem;   /* 752 galerie desktop : 4 × 179 + 3 × 12 */
+  --container-conference-title: 25rem;     /* 400 titre desktop (retour après « hospitalité ») */
+  --spacing-conference-min: 40.8%;         /* 617 / 1512 bord gauche minimal de la colonne (libère l'index fixe) */
+  --aspect-conference: 179 / 228;          /* images desktop */
+  --aspect-conference-sm: 172 / 216;       /* images mobile */
+  --leading-conference-caption: 0.9375rem; /* 15  interligne des légendes */
+}
+
+/* Colonne calée à droite (marge de l'en-tête), sans jamais passer sous l'index fixe */
+@utility pl-conference {
+  padding-left: max(var(--spacing-conference-min), calc(100% - var(--container-conference) - var(--spacing-header)));
+}
+
+/* Légende 12/15 : le chiffre romain suit l'interligne de la légende */
+@utility leading-conference-caption {
+  line-height: var(--leading-conference-caption);
+
+  & > span {
+    line-height: inherit;
+  }
+}

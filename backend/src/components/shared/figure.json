@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_shared_figures",
+  "info": {
+    "displayName": "Image légendée",
+    "icon": "picture"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "required": true
+    },
+    "caption": {
+      "type": "text"
+    }
+  }
+}

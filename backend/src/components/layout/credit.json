@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_layout_credits",
+  "info": {
+    "displayName": "Crédit",
+    "icon": "user"
+  },
+  "options": {},
+  "attributes": {
+    "role": {
+      "type": "string",
+      "required": true
+    },
+    "name": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_home_central_imagess",
+  "info": {
+    "displayName": "Images centrées",
+    "icon": "grid"
+  },
+  "options": {},
+  "attributes": {
+    "navTitle": {
+      "type": "string"
+    },
+    "figures": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.figure"
+    }
+  }
+}
