@@ -45,12 +45,13 @@ export default defineNuxtConfig({
     config: { stylistic: true },
   },
 
+  /** Polices auto-hébergées (@font-face dans assets/css/fonts.css) : aucun fournisseur distant. */
   fonts: {
     defaults: {
       weights: [400],
       styles: ['normal', 'italic'],
     },
-    families: [{ name: 'EB Garamond', provider: 'google' }],
+    providers: { google: false, googleicons: false, bunny: false, fontshare: false, fontsource: false, adobe: false },
   },
 
   /**

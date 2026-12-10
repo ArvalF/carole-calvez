@@ -31,7 +31,7 @@ onMounted(() => {
       toggle-class="pt-6 pb-4"
     >
       <template #header>
-        <p class="pt-1.75 font-sans text-close lg:border-b lg:border-default lg:pt-0 lg:pb-1.25">
+        <p class="pt-1.75 font-sans text-meta-lg lg:text-close lg:border-b lg:border-default lg:pt-0 lg:pb-1.25">
           <span class="inline-block min-w-25.5 uppercase lg:min-w-22.5">[ {{ conference.kind }} ]</span>
           <span class="inline-block lg:min-w-20.25">{{ conference.event }}<span class="lg:hidden">,</span></span>
           <span class="ml-1 lg:ml-0">{{ conference.year }}</span>

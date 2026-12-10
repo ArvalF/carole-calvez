@@ -39,7 +39,7 @@ useStrapiSeo(() => page.seo, { title: page.title })
       :items="indexItems"
     />
 
-    <h1 class="px-edge text-center text-body-tall lg:sr-only">
+    <h1 class="px-edge text-center text-body-tall max-lg:text-balance lg:sr-only">
       {{ page.title }}
       <span
         v-if="page.subtitle"

@@ -44,7 +44,7 @@ const headingId = useId()
             sizes="(min-width: 64rem) 17.5rem, 19.625rem"
             class="aspect-related-card w-full"
           />
-          <span class="mt-3 block font-display text-lead-md transition-opacity duration-300 ease-soft lg:absolute lg:inset-x-0 lg:top-4.75 lg:mt-0 lg:px-2 lg:text-center lg:hyphens-auto lg:break-words lg:text-card-title lg:text-blush lg:opacity-0 lg:group-hover:opacity-100 lg:group-focus-visible:opacity-100">
+          <span class="mt-3 block pl-4.25 text-lead-md lg:pl-0 lg:font-display transition-opacity duration-300 ease-soft lg:absolute lg:inset-x-0 lg:top-4.75 lg:mt-0 lg:px-2 lg:text-center lg:hyphens-auto lg:break-words lg:text-card-title lg:text-blush lg:opacity-0 lg:group-hover:opacity-100 lg:group-focus-visible:opacity-100">
             {{ project.title }}
           </span>
         </NuxtLink>

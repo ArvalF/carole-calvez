@@ -19,11 +19,11 @@ defineProps<{
       {{ block.navTitle }}
     </h2>
     <div class="lg:mx-auto lg:max-w-content">
-      <p class="mx-auto max-w-mobile-text px-gutter text-center text-body-lg lg:mx-0 lg:max-w-none lg:px-0 lg:text-left lg:text-body xl:whitespace-nowrap">
+      <p class="mx-auto max-w-mobile-text px-gutter max-lg:box-content text-center text-body-lg lg:mx-0 lg:max-w-none lg:px-0 lg:text-left lg:text-body xl:whitespace-nowrap">
         {{ block.intro }}
       </p>
 
-      <ol class="mx-auto mt-4.75 max-w-mobile-text lg:mx-0 lg:mt-3.25 lg:grid lg:max-w-triptych lg:grid-cols-3 lg:gap-x-triptych-gap">
+      <ol class="mx-auto mt-4.75 max-w-mobile-text border-b border-default pb-4.25 lg:mx-0 lg:border-0 lg:pb-0 lg:mt-3.25 lg:grid lg:max-w-triptych lg:grid-cols-3 lg:gap-x-triptych-gap">
         <li
           v-for="(column, index) in block.columns"
           :key="column.id"

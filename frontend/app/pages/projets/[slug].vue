@@ -36,7 +36,7 @@ useStrapiSeo(() => project.value?.seo, () => ({
       <h1 class="mx-auto max-w-78 font-display text-project-title-sm lg:max-w-none lg:text-display">
         {{ project.title }}
       </h1>
-      <p class="mt-15 font-sans text-meta lg:mt-4.5">
+      <p class="mt-15 font-sans text-caption lg:mt-4.5 lg:text-meta">
         <span
           v-if="project.category || project.client"
           class="block"

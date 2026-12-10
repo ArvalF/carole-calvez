@@ -6,8 +6,8 @@
 
 /* ---------- 1. Tokens bruts ---------- */
 @theme static {
-  /* Polices — ABC Areal, ABC Gramercy Display et Swiss 721 Extended sont des fontes sous licence :
-     déposer les fichiers .woff2 dans public/fonts/ (détectés par @nuxt/fonts), sinon repli. */
+  /* Polices — @font-face dans fonts.css (fichiers dans assets/fonts/). ABC Areal et ABC Gramercy Display
+     sont sous licence (dépôt privé obligatoire) ; Swiss 721 Extended n'est pas fournie : repli. */
   --font-serif: "EB Garamond", ui-serif, Georgia, serif;
   --font-sans: "ABC Areal", "Helvetica Neue", Arial, sans-serif;
   --font-display: "ABC Gramercy Display", "EB Garamond", ui-serif, Georgia, serif;
@@ -29,7 +29,9 @@
   --text-close: 0.625rem;        --text-close--line-height: 1.0625rem;    /* 10/17 Close × */
   --text-input: 0.6875rem;       --text-input--line-height: 1.125rem;     /* 11/18 newsletter, intertitres about */
   --text-numeral-lg: 0.75rem;    --text-numeral-lg--line-height: 2.1875rem; /* 12/35 menu mobile */
-  --text-caption: 0.75rem;       --text-caption--line-height: 1.125rem;   /* 12/18 légendes */
+  --text-caption: 0.75rem;       --text-caption--line-height: 1.125rem;   /* 12/18 légendes, étiquettes mobile */
+  --text-meta-lg: 0.75rem;       --text-meta-lg--line-height: 1.0625rem;  /* 12/17 métadonnées mobile (conférences, projets) */
+  --text-list-sm: 0.8125rem;     --text-list-sm--line-height: 1.0625rem;  /* 13/17 listes à propos, pop-up mobile */
   --text-footer: 0.75rem;        --text-footer--line-height: 1rem;        /* 12/16 pied de page */
   --text-kicker: 0.8125rem;      --text-kicker--line-height: 1.0625rem;   /* 13/17 intertitres projets */
   --text-label: 0.8125rem;       --text-label--line-height: 1.125rem;     /* 13/18 intertitres triptyque */
@@ -60,7 +62,7 @@
   --container-small-image: 30rem;         /* 480  petite image */
   --container-small-image-sm: 15.8125rem; /* 253  petite image mobile */
   --container-triptych-image-sm: 13.4375rem; /* 215 image triptyque mobile */
-  --container-mobile-text: 21.875rem;     /* 350  texte mobile */
+  --container-mobile-text: 21.8125rem;    /* 349  texte mobile */
   --container-mobile-card: 22.4375rem;    /* 359  titres interventions mobile */
   --container-panel: 27.3125rem;          /* 437  modales desktop */
   --container-panel-text: 24.5rem;        /* 392  texte des modales */

@@ -4,9 +4,9 @@
   --color-blush: #ed90cb;                 /* titre au survol des vignettes « autres réalisations » */
 
   /* Typographie */
-  --text-project-title-sm: 3.125rem;      --text-project-title-sm--line-height: 3.4375rem; /* 50/55 titre mobile */
+  --text-project-title-sm: 3.75rem;       --text-project-title-sm--line-height: 3.4375rem; /* 60/55 titre mobile */
   --text-project-lead: 1.5rem;            --text-project-lead--line-height: 2.0625rem;     /* 24/33 contexte desktop */
-  --text-project-lead-sm: 1.5rem;         --text-project-lead-sm--line-height: 1.625rem;   /* 24/26 contexte mobile */
+  --text-project-lead-sm: 1.4375rem;      --text-project-lead-sm--line-height: 1.75rem;    /* 23/28 contexte mobile */
   --text-project-label: 0.625rem;         --text-project-label--line-height: 1.0625rem;    /* 10/17 [ SUJET D'ÉTUDE ] desktop */
   --text-card-title: 3.4375rem;           --text-card-title--line-height: 3.8125rem;       /* 55/61 titre sur vignette */
 

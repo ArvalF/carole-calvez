@@ -12,7 +12,7 @@ defineProps<{
     :id="blockAnchor(block)"
     class="px-footer-x-sm pt-30 lg:pt-33 lg:pr-edge lg:pl-content"
   >
-    <h2 class="mx-auto max-w-mobile-text text-center text-body-tall lg:mx-0 lg:max-w-none lg:text-left lg:text-body">
+    <h2 class="mx-auto max-w-mobile-text text-center text-body-tall max-lg:text-balance lg:mx-0 lg:max-w-none lg:text-left lg:text-body">
       {{ block.title }}
       <span class="block italic max-lg:hidden">{{ block.subtitle }}</span>
     </h2>
@@ -31,7 +31,7 @@ defineProps<{
             class="mt-1.5 block w-rule-sm border-t border-default transition-colors duration-300 group-hover:border-accent-talk lg:mt-1 lg:w-rule"
             aria-hidden="true"
           />
-          <span class="mt-1.75 block max-w-mobile-card text-title italic lg:mt-3.5 lg:max-w-none">
+          <span class="mt-1.75 -mr-5.25 block max-w-mobile-card text-title italic lg:mt-3.5 lg:mr-0 lg:max-w-none">
             {{ conference.title }}
           </span>
         </NuxtLink>

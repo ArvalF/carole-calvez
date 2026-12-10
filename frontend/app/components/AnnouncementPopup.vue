@@ -32,7 +32,7 @@ const dismiss = () => {
   >
     <div
       v-if="announcement"
-      class="mt-5.75 text-lead-sm"
+      class="mt-9.25 max-w-76.5 -mb-3.5 text-list-sm lg:mt-5.75 lg:mb-0 lg:max-w-none lg:text-lead-sm"
     >
       <p class="italic">
         {{ announcement.kicker }}

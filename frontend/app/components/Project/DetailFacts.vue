@@ -26,7 +26,7 @@ defineProps<{
         </template>
         <StrapiRichText
           :content="fact.text"
-          class="pt-4.5 pb-2.5 text-center text-body-lg lg:pt-2.5 lg:pb-0 lg:text-left lg:text-body"
+          class="pt-4.5 pb-2.5 text-body-lg lg:pt-2.5 lg:pb-0 lg:text-left lg:text-body"
         />
       </UiAccordionItem>
     </li>

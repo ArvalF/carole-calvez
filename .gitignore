@@ -2,3 +2,6 @@ node_modules
 .DS_Store
 .idea
 *.log
+
+# Livraison brute des typographies (contient des polices sous licence)
+TYPOGRAPHIES - CAROLE CAVLEZ/

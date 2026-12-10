@@ -11,7 +11,7 @@ withDefaults(defineProps<{
 <template>
   <component
     :is="tag"
-    class="font-sans text-meta uppercase lg:text-project-label"
+    class="font-sans text-caption uppercase lg:text-project-label"
   >
     [ {{ text }} ]
   </component>

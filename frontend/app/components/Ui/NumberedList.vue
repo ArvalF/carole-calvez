@@ -12,7 +12,7 @@ defineProps<{
     <h2 class="text-input">
       {{ title }}
     </h2>
-    <ol class="text-list">
+    <ol class="text-list-sm lg:text-list">
       <li
         v-for="(entry, index) in entries"
         :key="entry.id"

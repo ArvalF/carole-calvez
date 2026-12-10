@@ -29,7 +29,7 @@ useStrapiSeo(() => page.seo, { title: page.title })
       :title="page.title"
       :items="indexItems"
     />
-    <h1 class="-mx-3.5 text-body lg:sr-only">
+    <h1 class="-mx-3.5 text-center text-body max-lg:text-balance lg:sr-only">
       {{ page.title }}
     </h1>
 

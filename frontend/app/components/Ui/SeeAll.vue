@@ -12,6 +12,6 @@ defineProps<{
     :to="link.url"
     class="inline-block font-sans text-link uppercase text-muted transition-colors hover:text-default"
   >
-    [ {{ link.label }} ↗ ]
+    [ {{ link.label }} <UiArrowUpRight /> ]
   </UiSmartLink>
 </template>

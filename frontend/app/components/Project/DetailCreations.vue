@@ -32,7 +32,7 @@ defineProps<{
             aria-hidden="true"
             class="mx-auto my-5 block w-2.75 border-t border-default lg:hidden"
           />
-          <span class="block font-sans text-numeral">{{ String(index + 1).padStart(2, '0') }}</span>
+          <span class="block font-sans text-meta tracking-label lg:text-numeral lg:tracking-normal">{{ String(index + 1).padStart(2, '0') }}</span>
           <h3 class="uppercase lg:mt-2">
             {{ creation.name }}
           </h3>
@@ -43,7 +43,7 @@ defineProps<{
           >
             <p
               v-if="note.label"
-              class="font-sans text-numeral tracking-label uppercase"
+              class="font-sans text-meta tracking-label uppercase lg:text-numeral"
             >
               {{ note.label }}
             </p>

@@ -22,7 +22,7 @@
         },
         {
           "image": {
-            "$media": "exposition-visiteurs.jpg"
+            "$media": "villa-savoye.jpg"
           },
           "caption": "Légende de l’image, lorem ipsum doloreum maxima"
         },
@@ -51,7 +51,7 @@
         },
         {
           "image": {
-            "$media": "portfolio-gants.jpg"
+            "$media": "gants-rouges.jpg"
           },
           "caption": "Légende de l’image, lorem ipsum doloreum maxima"
         }
@@ -74,13 +74,13 @@
         },
         {
           "image": {
-            "$media": "installation-manteau.jpg"
+            "$media": "galerie-exposition.jpg"
           },
           "caption": "Légende de l’image, lorem ipsum doloreum maxima"
         },
         {
           "image": {
-            "$media": "portfolio-gants.jpg"
+            "$media": "gants-rouges.jpg"
           },
           "caption": "Légende de l’image, lorem ipsum doloreum maxima"
         },
@@ -98,7 +98,7 @@
         },
         {
           "image": {
-            "$media": "cylindre-verre.jpg"
+            "$media": "verrerie-noir-blanc.jpg"
           },
           "caption": "Légende de l’image, lorem ipsum doloreum maxima"
         }
@@ -115,13 +115,13 @@
       "figures": [
         {
           "image": {
-            "$media": "portfolio-gants.jpg"
+            "$media": "gants-rouges.jpg"
           },
           "caption": "Légende de l’image, lorem ipsum doloreum maxima"
         },
         {
           "image": {
-            "$media": "installation-manteau.jpg"
+            "$media": "galerie-exposition.jpg"
           },
           "caption": "Légende de l’image, lorem ipsum doloreum maxima"
         }
@@ -380,7 +380,7 @@
       "client": "Musée d’Histoire Naturelle",
       "excerpt": "Invitation à concevoir la partie olfactive de l’installation d’Anaïs Tondeur pour l’exposition temporaire *Platéosaure, ceci est un dinosaure* présentée au Muséum d’Histoire naturelle de Neuchâtel.",
       "cover": {
-        "$media": "exposition-visiteurs.jpg"
+        "$media": "galerie-exposition.jpg"
       },
       "blocks": [
         {
@@ -691,7 +691,7 @@
       "client": "Musée d’Histoire Naturelle",
       "excerpt": "Invitation à concevoir la partie olfactive de l’installation d’Anaïs Tondeur pour l’exposition temporaire *Platéosaure, ceci est un dinosaure* présentée au Muséum d’Histoire naturelle de Neuchâtel.",
       "cover": {
-        "$media": "portfolio-gants.jpg"
+        "$media": "gants-rouges.jpg"
       },
       "blocks": [
         {
@@ -970,7 +970,7 @@
         "metaTitle": "Accueil",
         "metaDescription": "Pour Carole Calvez, l’odeur est un médium vivant qui accompagne objet, espace, geste, mémoire et histoires.",
         "shareImage": {
-          "$media": "fleur-verte-floue.jpg"
+          "$media": "fleur-blanche-orange.jpg"
         }
       },
       "blocks": [
@@ -979,12 +979,12 @@
           "title": "Recherche, Création et Scénographie olfactive",
           "images": [
             {
-              "$media": "laboratoire-flacons.jpg",
-              "alt": "Flacons et pipettes sur la paillasse du laboratoire"
+              "$media": "fleur-blanche-orange.jpg",
+              "alt": "Fleur blanche photographiée en mouvement sur fond orange"
             },
             {
-              "$media": "fleur-verte-floue.jpg",
-              "alt": "Fleur blanche photographiée en mouvement sur fond vert"
+              "$media": "flacon-curcuma.jpg",
+              "alt": "Ballon de laboratoire et flacon d’extrait de curcuma"
             }
           ]
         },
@@ -1020,7 +1020,7 @@
           },
           "figure": {
             "image": {
-              "$media": "verres-cristal.jpg"
+              "$media": "paillasse-flacons.jpg"
             },
             "caption": "Légende de l’image, lorem ipsum doloreum"
           }
@@ -1030,7 +1030,7 @@
           "navTitle": "Un regard curatorial",
           "figure": {
             "image": {
-              "$media": "tourbillon-fleurs.jpg"
+              "$media": "reflets-bleus-flou.jpg"
             },
             "caption": "Légende de l’image, lorem ipsum doloreum"
           },
@@ -1044,7 +1044,7 @@
             {
               "heading": "[ CULTURE ET PATRIMOINE ]",
               "image": {
-                "$media": "laboratoire-flacons.jpg"
+                "$media": "buste-platre.jpg"
               },
               "label": "Transmettre",
               "title": "L’odeur comme médium d’incarnation.",
@@ -1055,7 +1055,7 @@
             {
               "heading": "[ SCIENCE ET HISTOIRE ]",
               "image": {
-                "$media": "fleur-hellebore.jpg"
+                "$media": "bocal-verre.jpg"
               },
               "label": "Préserver",
               "title": "L’odeur comme médium de documentation",
@@ -1066,7 +1066,7 @@
             {
               "heading": "[ ART ET DESIGN ]",
               "image": {
-                "$media": "verrerie-noir-blanc.jpg"
+                "$media": "rosace-verre.jpg"
               },
               "label": "Créer",
               "title": "L’odeur comme médium d’experimentation",
@@ -1081,7 +1081,7 @@
           "navTitle": "Territoires d’expression",
           "figure": {
             "image": {
-              "$media": "cylindre-verre.jpg"
+              "$media": "verrerie-fond-noir.jpg"
             },
             "caption": "Légende de l’image, lorem ipsum doloreum"
           },
@@ -1092,7 +1092,7 @@
           "figures": [
             {
               "image": {
-                "$media": "chrysanthemes-flou.jpg"
+                "$media": "tourbillon-fleurs.jpg"
               },
               "caption": "Légende de l’image, lorem ipsum doloreum"
             }
@@ -1126,7 +1126,7 @@
           "__component": "home.small-image",
           "figure": {
             "image": {
-              "$media": "petales-orange-ciel.jpg"
+              "$media": "fleurs-rouges-flou.jpg"
             },
             "caption": "Légende de l’image, lorem ipsum doloreum"
           }
@@ -1169,7 +1169,7 @@
         "metaTitle": "Le laboratoire",
         "metaDescription": "Le Bureau CC est un laboratoire de recherche, d’expérimentation et de création dédié à l’odeur.",
         "shareImage": {
-          "$media": "laboratoire-flacons.jpg"
+          "$media": "flacons-grille.jpg"
         }
       },
       "blocks": [
@@ -1182,56 +1182,56 @@
           "axes": [
             {
               "image": {
-                "$media": "fleur-hellebore.jpg",
-                "alt": "Fleur d’hellébore photographiée en gros plan"
+                "$media": "flacons-grille.jpg",
+                "alt": "Flacons d’essences alignés sur une grille"
               },
               "title": "[ S’interroge sur le pouvoir\nsensoriel de l’odeur ]",
               "text": "Comment habiller un lieu par l’odeur ? Constituer un patrimoine olfactif autour d’un paysage ou d’un savoir-faire ? Faire dialoguer l’odeur avec la couleur et la matière ? Donner à ressentir une oeuvre à un public en situation de handicap ? Raconter une absence, un son, un souvenir, un concept ? Comment créer l’odeur de ce qui n’en a pas, ou recréer la mémoire olfactive de ce qui n’est plus ?"
             },
             {
               "image": {
-                "$media": "verres-cristal.jpg",
-                "alt": "Verres en cristal sous une lumière bleutée"
+                "$media": "plateau-flacons.jpg",
+                "alt": "Flacons et verrerie sur un plateau en verre"
               },
               "title": "[ Explore des ressources autant\nhistoriques et scientifiques\nque poétiques ]",
               "text": "Contenus scientifiques, analyses sensorielles, études historiques ou archéologiques, témoignages, textes littéraires, échantillons de terrain, dégustations, entretiens, formes, architectures, couleurs, émotions, sensations…"
             },
             {
               "image": {
-                "$media": "exposition-visiteurs.jpg",
-                "alt": "Visiteurs dans une exposition olfactive"
+                "$media": "pipettes-flacons.jpg",
+                "alt": "Pipettes et flacons sur une table blanche"
               },
               "title": "[ Croise les regards\net les expertises ]",
               "text": "Un travail mené en association avec des scientifiques, historiens, artistes, oenologues, architectes, scénographes, philosophes, designers, restaurateurs, ergothérapeutes, conservateurs, commissaires d’exposition, chimistes, archéologues, muséologues, neurobiologistes, anthropologues, compositeurs…"
             },
             {
               "image": {
-                "$media": "verrerie-noir-blanc.jpg",
-                "alt": "Verrerie de laboratoire en noir et blanc"
+                "$media": "mains-balance.jpg",
+                "alt": "Mains posant un bécher sur une balance de précision"
               },
               "title": "[ Compose des odeurs\nsur-mesure ]",
               "text": "De la plus abstraite à la plus figurative : l’odeur du toucher de la craie, du bruit des racines, d’un cépage oublié, de la chambre d’un poète, d’une superstition maritime, du silence du blanc, des bords de Loire, d’un avion, de la momification, de l’haleine du Platéosaure, des ateliers du Mobilier National, du four à bois des Jeux Olympiques..."
             },
             {
               "image": {
-                "$media": "installation-manteau.jpg",
-                "alt": "Installation olfactive autour d’un manteau suspendu"
+                "$media": "carte-echantillons.jpg",
+                "alt": "Carte d’échantillons olfactifs tenue à bout de bras"
               },
               "title": "[ Met en récit\net en espace ]",
               "text": "En imaginant des scénarios pour donner vie aux odeurs au contact des publics, sous forme d’expériences multisensorielles, d’installations immersives, de parcours scénographiques, de malles sensorielles, d’objets, d’expositions ou d’événements."
             },
             {
               "image": {
-                "$media": "portfolio-gants.jpg",
-                "alt": "Gants et échantillons de matériaux"
+                "$media": "coupe-verre.jpg",
+                "alt": "Coupe en cristal remplie de matières végétales"
               },
               "title": "[ Développe une matériauthèque\ntechnique ]",
               "text": "Dédiée à l’élaboration de dispositifs de diffusion sur-mesure et innovants, pour apporter du conseil et des réponses techniques adaptées à chaque projet."
             },
             {
               "image": {
-                "$media": "fleur-orange-abstraite.jpg",
-                "alt": "Fleur orange en mouvement"
+                "$media": "mouillettes.jpg",
+                "alt": "Mouillettes annotées de noms d’odeurs"
               },
               "title": "[ Accompagne la réflexion\nsur les mots ]",
               "text": "Comment parler des odeurs, les décrire et les raconter ? Un engagement qui se prolonge par du conseil éditorial, de la formation et l’animation de médiations."
@@ -1239,7 +1239,7 @@
           ],
           "figure": {
             "image": {
-              "$media": "petales-orange-ciel.jpg"
+              "$media": "portrait-carole-calvez.jpg"
             },
             "caption": "Portrait de Carole Calvez"
           }

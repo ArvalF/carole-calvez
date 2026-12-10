@@ -9,7 +9,7 @@ defineProps<{
 <template>
   <p
     v-if="category || client"
-    class="font-sans text-meta"
+    class="font-sans text-meta-lg lg:text-meta"
   >
     <span
       v-if="category"

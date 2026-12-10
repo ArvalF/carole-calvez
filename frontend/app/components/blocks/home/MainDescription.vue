@@ -8,7 +8,7 @@ defineProps<{
 </script>
 
 <template>
-  <section class="px-gutter pt-17 lg:px-edge lg:pt-27">
+  <section class="px-gutter pt-13.5 lg:px-edge lg:pt-27">
     <StrapiRichText
       :content="block.text"
       class="mx-auto max-w-mobile-text text-center text-lead-md lg:max-w-lead lg:text-lead"

@@ -28,7 +28,7 @@ const to = computed(() => localePath(`/projets/${props.project.slug}`))
     :id="anchor"
     class="scroll-mt-header-top"
   >
-    <p class="font-sans text-project-numeral">
+    <p class="font-sans text-meta-lg lg:text-project-numeral">
       [ {{ toRoman(index) }} ]
     </p>
     <hr class="mt-1 border-default lg:mt-1.25">
@@ -51,7 +51,7 @@ const to = computed(() => localePath(`/projets/${props.project.slug}`))
       </NuxtLink>
 
       <div class="flex flex-col lg:ml-4.75 lg:min-w-project-text lg:flex-1">
-        <h2 class="mt-2.25 font-display text-project-title-sm lg:mt-1 lg:text-project-title">
+        <h2 class="mt-2.75 font-display text-project-list-title-sm lg:mt-1 lg:text-project-title">
           <NuxtLink
             :to="to"
             class="transition-colors duration-300 hover:text-accent-project"
@@ -72,12 +72,12 @@ const to = computed(() => localePath(`/projets/${props.project.slug}`))
           class="mt-2.5 text-body-lg lg:mt-3 lg:max-w-project-text lg:text-body"
         />
 
-        <p class="mt-2.5 font-sans text-meta lg:mt-9">
+        <p class="mt-2.5 font-sans text-caption lg:mt-9 lg:text-meta">
           <NuxtLink
             :to="to"
             class="text-muted transition-colors hover:text-default"
           >
-            [ {{ viewLabel }} ↗ ]<span class="sr-only"> : {{ project.title }}</span>
+            [ {{ viewLabel }} <UiArrowUpRight /> ]<span class="sr-only"> : {{ project.title }}</span>
           </NuxtLink>
         </p>
       </div>

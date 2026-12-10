@@ -11,7 +11,7 @@ export const homePageMock: HomePage = {
     id: 1,
     metaTitle: 'Accueil',
     metaDescription: 'Pour Carole Calvez, l’odeur est un médium vivant qui accompagne objet, espace, geste, mémoire et histoires.',
-    shareImage: mockMedia('fleur-verte-floue'),
+    shareImage: mockMedia('fleur-blanche-orange'),
   },
   blocks: [
     {
@@ -19,8 +19,8 @@ export const homePageMock: HomePage = {
       __component: 'home.hero',
       title: 'Recherche, Création et Scénographie olfactive',
       images: [
-        mockMedia('laboratoire-flacons', 'Flacons et pipettes sur la paillasse du laboratoire'),
-        mockMedia('fleur-verte-floue', 'Fleur blanche photographiée en mouvement sur fond vert'),
+        mockMedia('fleur-blanche-orange', 'Fleur blanche photographiée en mouvement sur fond orange'),
+        mockMedia('flacon-curcuma', 'Ballon de laboratoire et flacon d’extrait de curcuma'),
       ],
     },
     {
@@ -40,13 +40,13 @@ export const homePageMock: HomePage = {
         { id: 4, title: '[ COMPOSER\nDES ODEURS SUR-MESURE ]', text: `${question} Donner à ressentir une oeuvre à un public en situation de handicap ? Raconter une absence, un son, un souvenir, un concept ? Comment créer l’odeur de ce qui n’en a pas, ou recréer la mémoire olfactive de ce qui n’est plus ?` },
       ],
       link: { id: 1, label: 'Tout voir', url: '/laboratoire' },
-      figure: mockFigure('verres-cristal'),
+      figure: mockFigure('paillasse-flacons'),
     },
     {
       id: 4,
       __component: 'home.image-caption',
       navTitle: 'Un regard curatorial',
-      figure: mockFigure('tourbillon-fleurs'),
+      figure: mockFigure('reflets-bleus-flou'),
       text: 'Par l’alchimie qui lie l’odeur au paysage, à la couleur et à la matière, Carole Calvez développe un regard curatorial poétique et technique, et scénarise des expériences immersives en collaboration avec institutions, artistes, chercheurs et marques.',
     },
     {
@@ -58,7 +58,7 @@ export const homePageMock: HomePage = {
         {
           id: 1,
           heading: '[ CULTURE ET PATRIMOINE ]',
-          image: mockMedia('laboratoire-flacons'),
+          image: mockMedia('buste-platre'),
           label: 'Transmettre',
           title: 'L’odeur comme médium d’incarnation.',
           description: 'Scénographies d’exposition, muséographies et dispositifs de médiation immersifs',
@@ -68,7 +68,7 @@ export const homePageMock: HomePage = {
         {
           id: 2,
           heading: '[ SCIENCE ET HISTOIRE ]',
-          image: mockMedia('fleur-hellebore'),
+          image: mockMedia('bocal-verre'),
           label: 'Préserver',
           title: 'L’odeur comme médium de documentation',
           description: 'Reconstitutions historiques et archéologiques, études olfactives et protocoles de recherche académique.',
@@ -78,7 +78,7 @@ export const homePageMock: HomePage = {
         {
           id: 3,
           heading: '[ ART ET DESIGN ]',
-          image: mockMedia('verrerie-noir-blanc'),
+          image: mockMedia('rosace-verre'),
           label: 'Créer',
           title: 'L’odeur comme médium d’experimentation',
           description: 'Co-création d’objets, installations artistiques, performances et recherches conceptuelles ou plastiques',
@@ -91,14 +91,14 @@ export const homePageMock: HomePage = {
       id: 6,
       __component: 'home.image-text',
       navTitle: 'Territoires d’expression',
-      figure: mockFigure('cylindre-verre'),
+      figure: mockFigure('verrerie-fond-noir'),
       text: 'Cette approche s’étend aujourd’hui à de nouveaux territoires : les espaces de vie, d’accueil et de soin (Architecture, Hospitalité, Care Design), ainsi que les projets d’exception pour des Maisons, fondations et marques (identités olfactives, éditions limitées, scénographies d’événements). Elle mène également des explorations artistiques libres autour de l’odeur. Ses créations ont notamment été exposées à la *Milano Design Week* et *Art Basel*.',
     },
     {
       id: 7,
       __component: 'home.central-images',
       navTitle: null,
-      figures: [mockFigure('chrysanthemes-flou')],
+      figures: [mockFigure('tourbillon-fleurs')],
     },
     {
       id: 8,
@@ -113,7 +113,7 @@ export const homePageMock: HomePage = {
       id: 9,
       __component: 'home.small-image',
       navTitle: null,
-      figure: mockFigure('petales-orange-ciel'),
+      figure: mockFigure('fleurs-rouges-flou'),
     },
     {
       id: 10,

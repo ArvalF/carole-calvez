@@ -37,6 +37,8 @@ Au démarrage, Strapi (`backend/src/bootstrap/`) :
 - importe **une seule fois** le contenu de maquette en FR et EN (`seed.ts`, données `backend/database/seed/content*.json`
   et images `backend/database/seed/files/`) si aucun projet n'existe. `SEED_FORCE=true` pour le rejouer,
   `SEED_RESET=true` pour **tout supprimer** puis réimporter (à ne lancer qu'une fois, sur une base de dev).
+  Lors d'un import forcé, les images de la médiathèque portant le même nom qu'un fichier de
+  `backend/database/seed/files/` sont remplacées par ce fichier.
 
 Créer ensuite le compte administrateur sur http://localhost:1337/admin.
 

@@ -11,7 +11,7 @@ defineProps<{
   <section class="px-gutter pt-30 lg:mt-14.5 lg:flex lg:min-h-lab-intro-h lg:items-center lg:px-edge lg:pt-0">
     <StrapiRichText
       :content="block.text"
-      class="mx-auto min-h-lab-intro-h-sm max-w-mobile-text text-center text-lead-md lg:min-h-0 lg:max-w-lab-intro lg:text-lead"
+      class="mx-auto min-h-lab-intro-h-sm max-w-mobile-text text-center text-body-lg lg:min-h-0 lg:max-w-lab-intro lg:text-lead"
     />
   </section>
 </template>

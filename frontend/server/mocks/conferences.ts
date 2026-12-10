@@ -24,24 +24,24 @@ export const conferencesMock: Conference[] = [
   conference(1, 'le-design-a-fleur-de-sens', 'Le design à fleur de sens', [
     mockFigure('fleur-orange-abstraite', caption),
     mockFigure('verrerie-noir-blanc', caption),
-    mockFigure('exposition-visiteurs', caption),
+    mockFigure('villa-savoye', caption),
     mockFigure('laboratoire-flacons', caption),
   ]),
   conference(2, 'les-nouveaux-codes-de-l-hospitalite', 'Les nouveaux codes de l’hospitalité et le design olfactif', [
     mockFigure('verres-cristal', caption),
-    mockFigure('portfolio-gants', caption),
+    mockFigure('gants-rouges', caption),
   ]),
   conference(3, 'la-villa-par-les-sens', 'La villa par les sens', [
     mockFigure('verres-cristal', caption),
-    mockFigure('installation-manteau', caption),
-    mockFigure('portfolio-gants', caption),
+    mockFigure('galerie-exposition', caption),
+    mockFigure('gants-rouges', caption),
     mockFigure('verrerie-noir-blanc', caption),
     mockFigure('laboratoire-flacons', caption),
-    mockFigure('cylindre-verre', caption),
+    mockFigure('verrerie-noir-blanc', caption),
   ]),
   conference(4, 'reinventer-la-visite-guidee', 'Réinventer la visite guidée : quand l’olfaction soutient le discours', [
-    mockFigure('portfolio-gants', caption),
-    mockFigure('installation-manteau', caption),
+    mockFigure('gants-rouges', caption),
+    mockFigure('galerie-exposition', caption),
   ]),
   conference(5, 'la-villa-par-les-sens-2', 'La villa par les sens', [
     mockFigure('fleur-hellebore', caption),

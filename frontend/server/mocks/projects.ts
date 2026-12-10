@@ -120,9 +120,9 @@ const project = (
 
 const projects: ProjectDetail[] = [
   project(1, 'la-villa-savoye', 'La Villa Savoye', 'fleur-hellebore', layoutFull()),
-  project(2, 'la-demeure-de-ronsar', 'La Demeure de Ronsar', 'exposition-visiteurs', layoutShort()),
+  project(2, 'la-demeure-de-ronsar', 'La Demeure de Ronsar', 'galerie-exposition', layoutShort()),
   project(3, 'la-momification-egyptienne', 'La momification égyptienne', 'verrerie-noir-blanc', layoutFull()),
-  project(4, 'le-plateosaure', 'Le Plaétosaure', 'portfolio-gants', layoutShort()),
+  project(4, 'le-plateosaure', 'Le Plaétosaure', 'gants-rouges', layoutShort()),
 ]
 
 const toCard = ({ id, documentId, title, slug, cover }: ProjectDetail): ProjectCard => ({ id, documentId, title, slug, cover })

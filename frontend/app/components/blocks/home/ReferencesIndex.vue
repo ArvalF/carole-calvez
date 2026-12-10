@@ -14,7 +14,7 @@ defineProps<{
     :id="blockAnchor(block)"
     class="px-edge pt-25.5 text-center lg:pt-35"
   >
-    <h2 class="mx-auto max-w-mobile-text text-body-tall lg:max-w-none lg:text-body">
+    <h2 class="mx-auto max-w-mobile-text text-body-tall max-lg:text-balance lg:max-w-none lg:text-body">
       {{ block.title }}
       <span class="block italic max-lg:hidden">{{ block.subtitle }}</span>
     </h2>
@@ -28,7 +28,7 @@ defineProps<{
           :to="localePath(`/projets/${project.slug}`)"
           class="group mx-auto block w-fit"
         >
-          <span class="block font-display text-display-sm transition-colors duration-300 group-hover:text-accent-project lg:text-display">
+          <span class="block font-display text-display-sm max-lg:text-balance transition-colors duration-300 group-hover:text-accent-project lg:text-display">
             {{ project.title }}
           </span>
           <span class="mt-3 block lg:mt-4.5">

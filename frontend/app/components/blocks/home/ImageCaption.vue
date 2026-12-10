@@ -27,7 +27,7 @@ defineProps<{
       />
       <StrapiRichText
         :content="block.text"
-        class="mx-auto mt-13.5 max-w-mobile-text px-gutter text-center text-lead-md lg:mt-1.75 lg:max-w-lead lg:px-0 lg:text-left lg:text-lead"
+        class="mx-auto mt-13.5 max-w-mobile-text px-gutter max-lg:box-content text-center text-lead-md lg:mt-1.75 lg:max-w-lead lg:px-0 lg:text-left lg:text-lead"
       />
     </div>
   </section>

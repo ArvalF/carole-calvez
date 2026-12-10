@@ -13,7 +13,7 @@ defineProps<{
 <template>
   <section
     :id="blockAnchor(block)"
-    class="flex flex-col pt-17 lg:px-edge lg:pt-18.25"
+    class="flex flex-col pt-13.25 lg:px-edge lg:pt-18.25"
   >
     <h2
       v-if="block.navTitle"
@@ -22,7 +22,7 @@ defineProps<{
       {{ block.navTitle }}
     </h2>
     <div class="flex flex-col lg:mx-auto lg:w-full lg:max-w-content lg:pl-column-offset">
-      <p class="mx-auto mt-17.5 max-w-mobile-text px-gutter text-center text-body-lg lg:mx-0 lg:mt-0 lg:max-w-none lg:px-0 lg:text-left lg:text-body">
+      <p class="mx-auto mt-17.5 max-w-mobile-text px-gutter max-lg:box-content text-center text-body-lg lg:mx-0 lg:mt-0 lg:max-w-none lg:px-0 lg:text-left lg:text-body">
         {{ block.intro }}
       </p>
 

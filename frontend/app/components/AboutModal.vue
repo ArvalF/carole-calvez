@@ -38,7 +38,7 @@ const projectEntries = computed(() => about.value?.latestProjects.map(project =>
       v-if="about"
       class="mt-5.75 max-lg:pl-2 lg:pb-3.5"
     >
-      <p class="text-lead-sm">
+      <p class="text-body-lg lg:text-lead-sm">
         {{ about.intro }}
         <a
           v-if="about.cv"
@@ -64,7 +64,7 @@ const projectEntries = computed(() => about.value?.latestProjects.map(project =>
             :content="line.text"
             inline
             tag="p"
-            class="text-list"
+            class="text-list-sm lg:text-list"
           />
         </section>
       </div>

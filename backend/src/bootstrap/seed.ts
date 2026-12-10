@@ -97,24 +97,22 @@ export async function seedContent(strapi: Core.Strapi) {
   const uploadMedia = async (name: string, alt: string | null): Promise<number> => {
     const cached = mediaIds.get(name);
     if (cached) return cached;
+    const filepath = path.join(seedDir, 'files', name);
+    const data = { fileInfo: { name, alternativeText: alt, caption: null } };
+    const source = {
+      filepath,
+      originalFilename: name,
+      mimetype: MIME[path.extname(name).toLowerCase()] ?? 'application/octet-stream',
+      size: fs.statSync(filepath).size,
+    };
     const found = await strapi.db.query('plugin::upload.file').findOne({ where: { name } });
     if (found) {
+      // Import forcé : le fichier de database/seed/files remplace celui de la médiathèque (même nom)
+      if (force) await strapi.plugin('upload').service('upload').replace(found.id, { data, file: source });
       mediaIds.set(name, found.id);
       return found.id;
     }
-    const filepath = path.join(seedDir, 'files', name);
-    const [file] = await strapi
-      .plugin('upload')
-      .service('upload')
-      .upload({
-        data: { fileInfo: { name, alternativeText: alt, caption: null } },
-        files: {
-          filepath,
-          originalFilename: name,
-          mimetype: MIME[path.extname(name).toLowerCase()] ?? 'application/octet-stream',
-          size: fs.statSync(filepath).size,
-        },
-      });
+    const [file] = await strapi.plugin('upload').service('upload').upload({ data, files: source });
     mediaIds.set(name, file.id);
     return file.id;
   };
