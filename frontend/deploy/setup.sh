@@ -1,16 +1,20 @@
 #!/bin/bash
 # Première installation du front sur un serveur Debian/Ubuntu. Peut être relancé sans risque.
 #
-#   DOMAIN=www.exemple.fr ./setup.sh
+#   ./setup.sh
 #
-# À lancer avec un utilisateur normal ayant sudo (pas en root).
+# À lancer SUR LE SERVEUR, avec un utilisateur normal ayant sudo (pas en root).
 # Strapi est hébergé ailleurs : seul le front est installé ici.
-# Options : PORT (3001), APP_DIR (/var/www/carole), REPO_URL,
+# Options (ex. PORT=3002 ./setup.sh) : DOMAIN (bureaucarolecalvez.com), PORT (3001),
+#   APP_DIR (/var/www/carole), REPO_URL,
 #   CMS_URL    URL publique de Strapi (https://strapi.bureaucarolecalvez.com)
 #   STRAPI_URL URL de Strapi vue du serveur, si différente (par défaut CMS_URL)
+
+# Lancé avec « sh setup.sh » : repasse sur bash, nécessaire au script
+[ -n "$BASH_VERSION" ] || exec bash "$0" "$@"
 set -eo pipefail
 
-: "${DOMAIN:?DOMAIN manquant, ex. DOMAIN=www.exemple.fr}"
+DOMAIN="${DOMAIN:-bureaucarolecalvez.com}"
 CMS_URL="${CMS_URL:-https://strapi.bureaucarolecalvez.com}"
 CMS_URL="${CMS_URL%/}" # sans « / » final
 PORT="${PORT:-3001}"

@@ -107,8 +107,10 @@ ensuite dans `frontend/.env` du serveur : `NUXT_STRAPI_URL` (données) et `NUXT_
 le dépôt GitHub. Copier `setup.sh` sur le serveur puis, avec un utilisateur ayant sudo (pas root) :
 
 ```bash
-DOMAIN=www.exemple.fr ./setup.sh
+./setup.sh
 ```
+
+Domaine par défaut : `bureaucarolecalvez.com` (autre domaine : `DOMAIN=... ./setup.sh`).
 
 Le script installe Nginx, certbot, Node (nvm) et PM2, clone le dépôt dans `/var/www/carole`, crée `frontend/.env`,
 construit et lance le site, puis configure le démarrage automatique et HTTPS.
