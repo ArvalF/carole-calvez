@@ -97,6 +97,32 @@ la branche **`dist-strapi`** : fichiers de `backend/` à la racine + `dist/` com
 Sur le serveur (dossier cloné sur `dist-strapi`, avec son propre `.env`) : `git pull && npm ci`, puis `NODE_ENV=production npm run start`.
 Ne pas y lancer `npm run build`. `.env`, `.tmp/` (base SQLite) et `public/uploads/` ne sont pas versionnés : à sauvegarder.
 
+## Déploiement du frontend
+
+Serveur Debian/Ubuntu, avec PM2 (process `carole-frontend`, port 3001) derrière Nginx. Scripts dans `frontend/deploy/`.
+
+**Première installation** — DNS du domaine déjà pointé sur le serveur, Strapi démarré, clé SSH du serveur autorisée sur
+le dépôt GitHub. Copier `setup.sh` sur le serveur puis, avec un utilisateur ayant sudo (pas root) :
+
+```bash
+DOMAIN=www.exemple.fr CMS_URL=https://cms.exemple.fr ./setup.sh
+```
+
+Le script installe Nginx, certbot, Node (nvm) et PM2, clone le dépôt dans `/var/www/carole`, crée `frontend/.env`,
+construit et lance le site, puis configure le démarrage automatique et HTTPS.
+
+**Ensuite**, depuis `/var/www/carole/frontend` :
+
+| Besoin | Commande |
+|---|---|
+| Déployer la dernière version de `main` | `./deploy/redeploy.sh` |
+| Relancer (après modification de `.env`) | `./deploy/restart.sh` |
+| État / logs | `pm2 status` / `pm2 logs carole-frontend` |
+| Revenir en arrière | `ln -sfn releases/<version> current && ./deploy/restart.sh` |
+
+Le build ne touche pas au site en ligne : s'il échoue, l'ancienne version reste servie. Les 3 dernières versions sont
+gardées dans `frontend/releases/`. La relance coupe le site environ une seconde.
+
 ## Front
 
 Pages : `/` (home en dynamic zone), `/projets`, `/projets/[slug]`, `/conferences`, `/laboratoire`.
