@@ -1,0 +1,74 @@
+# Compile le backend Strapi et publie le résultat sur la branche « dist-strapi ».
+# La branche contient les fichiers de backend/ à sa racine + dist/ compilé :
+# le serveur n'a plus qu'à faire « npm ci » puis « npm run start » (pas de build).
+name: Build Strapi to dist-strapi
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'backend/**'
+      - '.github/workflows/dist-strapi.yml'
+  # Lancement manuel : Actions → Build Strapi to dist-strapi → Run workflow
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dist-strapi
+  cancel-in-progress: false
+
+env:
+  BRANCH: dist-strapi
+
+jobs:
+  build:
+    # Un lancement manuel depuis une autre branche ne doit pas écraser la livraison
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: backend/.nvmrc
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+
+      - name: Install
+        working-directory: backend
+        run: npm ci --include=dev --include=optional
+
+      - name: Build
+        working-directory: backend
+        run: npm run build
+
+      - name: Publish to dist-strapi
+        run: |
+          test -f backend/dist/build/index.html
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Contenu de la branche = fichiers versionnés de backend/ + dist/ compilé,
+          # préparé dans un index séparé (la copie de travail n'est pas modifiée)
+          export GIT_DIR="$PWD/.git" GIT_WORK_TREE="$PWD/backend" GIT_INDEX_FILE="$RUNNER_TEMP/dist-strapi.index"
+          cd backend
+          git read-tree HEAD:backend
+          git add -f dist # dist/ est ignoré par backend/.gitignore
+          tree=$(git write-tree)
+
+          # Ajoute un commit à la branche si elle existe, sinon la crée
+          parent=()
+          if [ -n "$(git ls-remote --heads origin "refs/heads/$BRANCH")" ]; then
+            git fetch --depth=1 origin "refs/heads/$BRANCH"
+            if [ "$(git rev-parse 'FETCH_HEAD^{tree}')" = "$tree" ]; then
+              echo "Aucun changement à publier"
+              exit 0
+            fi
+            parent=(-p "$(git rev-parse FETCH_HEAD)")
+          fi
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m "build: strapi depuis main@${GITHUB_SHA::7}")
+          git push origin "$commit:refs/heads/$BRANCH"

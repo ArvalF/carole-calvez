@@ -89,6 +89,14 @@ et dans la liste blanche `frontend/server/utils/cms-endpoints.ts`.
     `false` pour lire Strapi (réglage actuel de `frontend/.env`)
   - `NUXT_STRAPI_URL`, `NUXT_STRAPI_TOKEN` (serveur uniquement), `NUXT_PUBLIC_CMS_URL` (médias `/uploads`)
 
+## Déploiement du backend
+
+À chaque push sur `main` qui touche `backend/`, le workflow `.github/workflows/dist-strapi.yml` compile Strapi et publie
+la branche **`dist-strapi`** : fichiers de `backend/` à la racine + `dist/` compilé. Ne pas modifier cette branche à la main.
+
+Sur le serveur (dossier cloné sur `dist-strapi`, avec son propre `.env`) : `git pull && npm ci`, puis `NODE_ENV=production npm run start`.
+Ne pas y lancer `npm run build`. `.env`, `.tmp/` (base SQLite) et `public/uploads/` ne sont pas versionnés : à sauvegarder.
+
 ## Front
 
 Pages : `/` (home en dynamic zone), `/projets`, `/projets/[slug]`, `/conferences`, `/laboratoire`.
