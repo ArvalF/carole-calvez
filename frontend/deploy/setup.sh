@@ -1,16 +1,20 @@
 #!/bin/bash
 # Première installation du front sur un serveur Debian/Ubuntu. Peut être relancé sans risque.
 #
-#   DOMAIN=www.exemple.fr CMS_URL=https://cms.exemple.fr ./setup.sh
+#   DOMAIN=www.exemple.fr ./setup.sh
 #
 # À lancer avec un utilisateur normal ayant sudo (pas en root).
-# Options : PORT (3001), STRAPI_URL (http://localhost:1337), APP_DIR (/var/www/carole), REPO_URL
+# Strapi est hébergé ailleurs : seul le front est installé ici.
+# Options : PORT (3001), APP_DIR (/var/www/carole), REPO_URL,
+#   CMS_URL    URL publique de Strapi (https://strapi.bureaucarolecalvez.com)
+#   STRAPI_URL URL de Strapi vue du serveur, si différente (par défaut CMS_URL)
 set -eo pipefail
 
 : "${DOMAIN:?DOMAIN manquant, ex. DOMAIN=www.exemple.fr}"
-: "${CMS_URL:?CMS_URL manquant (URL publique de Strapi), ex. CMS_URL=https://cms.exemple.fr}"
+CMS_URL="${CMS_URL:-https://strapi.bureaucarolecalvez.com}"
+CMS_URL="${CMS_URL%/}" # sans « / » final
 PORT="${PORT:-3001}"
-STRAPI_URL="${STRAPI_URL:-http://localhost:1337}"
+STRAPI_URL="${STRAPI_URL:-$CMS_URL}"
 APP_DIR="${APP_DIR:-/var/www/carole}"
 REPO_URL="${REPO_URL:-git@github.com:ArvalF/carole-calvez.git}"
 

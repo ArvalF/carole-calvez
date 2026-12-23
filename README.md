@@ -100,12 +100,14 @@ Ne pas y lancer `npm run build`. `.env`, `.tmp/` (base SQLite) et `public/upload
 ## Déploiement du frontend
 
 Serveur Debian/Ubuntu, avec PM2 (process `carole-frontend`, port 3001) derrière Nginx. Scripts dans `frontend/deploy/`.
+Strapi est hébergé séparément (`https://strapi.bureaucarolecalvez.com`, valeur par défaut de `setup.sh`) ; son URL se change
+ensuite dans `frontend/.env` du serveur : `NUXT_STRAPI_URL` (données) et `NUXT_PUBLIC_CMS_URL` (images), puis `./deploy/restart.sh`.
 
 **Première installation** — DNS du domaine déjà pointé sur le serveur, Strapi démarré, clé SSH du serveur autorisée sur
 le dépôt GitHub. Copier `setup.sh` sur le serveur puis, avec un utilisateur ayant sudo (pas root) :
 
 ```bash
-DOMAIN=www.exemple.fr CMS_URL=https://cms.exemple.fr ./setup.sh
+DOMAIN=www.exemple.fr ./setup.sh
 ```
 
 Le script installe Nginx, certbot, Node (nvm) et PM2, clone le dépôt dans `/var/www/carole`, crée `frontend/.env`,
