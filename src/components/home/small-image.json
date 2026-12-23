@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_home_small_images",
+  "info": {
+    "displayName": "Petite image",
+    "icon": "picture"
+  },
+  "options": {},
+  "attributes": {
+    "navTitle": {
+      "type": "string"
+    },
+    "figure": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.figure",
+      "required": true
+    }
+  }
+}

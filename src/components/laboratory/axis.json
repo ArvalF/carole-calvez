@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_laboratory_axiss",
+  "info": {
+    "displayName": "Axe de recherche",
+    "icon": "lightbulb"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "required": true
+    },
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "text": {
+      "type": "richtext",
+      "required": true
+    }
+  }
+}

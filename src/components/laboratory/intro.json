@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_laboratory_intros",
+  "info": {
+    "displayName": "Texte d’introduction",
+    "icon": "quote"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "richtext",
+      "required": true
+    }
+  }
+}

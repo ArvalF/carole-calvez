@@ -1,0 +1,121 @@
+{
+  "conferences": [
+    { "kind": "Talk" }, { "kind": "Talk" }, { "kind": "Talk" }, { "kind": "Talk" }, { "kind": "Talk" }, { "kind": "Talk" }
+  ],
+  "projects": [
+    { "subtitle": "Inner natures", "category": "Perfume creation", "client": "Natural History Museum", "relatedTitle": "Other projects" },
+    { "subtitle": "Inner natures", "category": "Perfume creation", "client": "Natural History Museum", "relatedTitle": "Other projects" },
+    { "subtitle": "Inner natures", "category": "Perfume creation", "client": "Natural History Museum", "relatedTitle": "Other projects" },
+    { "subtitle": "Inner natures", "category": "Perfume creation", "client": "Natural History Museum", "relatedTitle": "Other projects" }
+  ],
+  "singles": {
+    "global": {
+      "tagline": "Olfactory research, creation and scenography",
+      "navigation": [
+        { "label": "The laboratory" },
+        { "label": "Projects" },
+        { "label": "Talks" },
+        { "label": "About" }
+      ],
+      "contactTitle": "Let’s stay in touch",
+      "contactSubtitle": "Projects, commissions and collaborations",
+      "newsletterPlaceholder": "Enter your email",
+      "newsletterButtonLabel": "Subscribe",
+      "defaultSeo": { "metaDescription": "Olfactory research, creation and scenography" }
+    },
+    "about": {
+      "cvLabel": "[ Download the CV ]",
+      "latestProjectsTitle": "[ LATEST PROJECTS ]",
+      "lists": [
+        { "title": "[ RECENT TALKS ]" },
+        { "title": "[ AWARDS ]" },
+        { "title": "[ EXHIBITIONS ]" }
+      ]
+    },
+    "announcement": {
+      "kicker": "Coming soon",
+      "text": "Discover Yu Nishimura’s paintings through a sensory experience. [Register](https://www.lafayetteanticipations.com)"
+    },
+    "home-page": {
+      "seo": {
+        "metaTitle": "Home",
+        "metaDescription": "For Carole Calvez, scent is a living medium that accompanies objects, spaces, gestures, memories and stories."
+      },
+      "blocks": [
+        { "title": "Olfactory research, creation and scenography" },
+        { "text": "For Carole Calvez, scent is a living medium that accompanies objects, spaces, gestures, memories and stories. Known as the Nose of museums, she explores the invisible for culture, science and design by giving form to the intangible: a dinosaur’s breath, the scent of a curve, the smell of happiness." },
+        {
+          "navTitle": "Research laboratory",
+          "intro": "Bureau CC is a research, experimentation and creation laboratory dedicated to scent, which...",
+          "items": [
+            { "title": "[ EXPLORE RESOURCES\nAS HISTORICAL AND SCIENTIFIC AS THEY ARE POETIC ]" },
+            { "title": "[ COMPOSE\nBESPOKE SCENTS ]" },
+            { "title": "[ EXPLORE RESOURCES\nAS HISTORICAL AND SCIENTIFIC AS THEY ARE POETIC ]" },
+            { "title": "[ COMPOSE\nBESPOKE SCENTS ]" }
+          ],
+          "link": { "label": "See all" }
+        },
+        { "navTitle": "A curatorial eye" },
+        {
+          "navTitle": "Founding triptych",
+          "columns": [
+            { "heading": "[ CULTURE AND HERITAGE ]", "label": "Transmit", "partnersLabel": "In dialogue with" },
+            { "heading": "[ SCIENCE AND HISTORY ]", "label": "Preserve", "partnersLabel": "In dialogue with" },
+            { "heading": "[ ART AND DESIGN ]", "label": "Create", "partnersLabel": "In dialogue with" }
+          ]
+        },
+        { "navTitle": "Fields of expression" },
+        {},
+        {
+          "navTitle": "Index of references",
+          "title": "INDEX OF REFERENCES (PROJECTS & RESEARCH)",
+          "subtitle": "A selection of documented case studies and history",
+          "link": { "label": "See all" }
+        },
+        {},
+        {
+          "navTitle": "Talks and teaching",
+          "title": "INDEX OF INTERVENTIONS (TALKS & TEACHING)",
+          "subtitle": "An overview of talks, lectures, training sessions and workshops",
+          "link": { "label": "See all" }
+        }
+      ]
+    },
+    "laboratory": {
+      "title": "The laboratory",
+      "relatedTitle": "Other projects",
+      "seo": {
+        "metaTitle": "The laboratory",
+        "metaDescription": "Bureau CC is a research, experimentation and creation laboratory dedicated to scent."
+      },
+      "blocks": [
+        { "text": "Bureau CC is a research, experimentation and creation laboratory dedicated to scent, which..." },
+        {
+          "axes": [
+            { "title": "[ Questions the sensory\npower of scent ]" },
+            { "title": "[ Explores resources as\nhistorical and scientific\nas they are poetic ]" },
+            { "title": "[ Brings together perspectives\nand expertise ]" },
+            { "title": "[ Composes bespoke\nscents ]" },
+            { "title": "[ Builds narratives\nand spaces ]" },
+            { "title": "[ Develops a technical\nmaterials library ]" },
+            { "title": "[ Supports reflection\non words ]" }
+          ],
+          "figure": { "caption": "Portrait of Carole Calvez" }
+        }
+      ]
+    },
+    "projects-page": {
+      "indexTitle": "INDEX OF PROJECTS",
+      "title": "INDEX OF REFERENCES",
+      "subtitle": "(PROJECTS & RESEARCH)",
+      "viewLabel": "View",
+      "seo": {
+        "metaTitle": "Projects",
+        "metaDescription": "Index of Bureau Carole Calvez projects: perfume creation, olfactory installations and research."
+      }
+    },
+    "conferences-page": {
+      "title": "INDEX OF INTERVENTIONS (TALKS & TEACHING)"
+    }
+  }
+}

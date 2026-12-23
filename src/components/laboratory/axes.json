@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_laboratory_axess",
+  "info": {
+    "displayName": "Axes de recherche",
+    "icon": "grid"
+  },
+  "options": {},
+  "attributes": {
+    "axes": {
+      "type": "component",
+      "repeatable": true,
+      "component": "laboratory.axis"
+    },
+    "figure": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.figure"
+    }
+  }
+}

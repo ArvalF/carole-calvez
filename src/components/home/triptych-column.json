@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_home_triptych_columns",
+  "info": {
+    "displayName": "Colonne du triptyque",
+    "icon": "layout"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "partnersLabel": {
+      "type": "string",
+      "required": true
+    },
+    "partners": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

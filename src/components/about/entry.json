@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_about_entrys",
+  "info": {
+    "displayName": "Ligne",
+    "icon": "feather"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

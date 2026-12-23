@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_project_images",
+  "info": {
+    "displayName": "Grande image",
+    "icon": "picture"
+  },
+  "options": {},
+  "attributes": {
+    "figure": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.figure",
+      "required": true
+    },
+    "format": {
+      "type": "enumeration",
+      "enum": [
+        "landscape",
+        "portrait"
+      ],
+      "default": "landscape",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_home_triptychs",
+  "info": {
+    "displayName": "Triptyque",
+    "icon": "layout"
+  },
+  "options": {},
+  "attributes": {
+    "navTitle": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "text",
+      "required": true
+    },
+    "columns": {
+      "type": "component",
+      "repeatable": true,
+      "component": "home.triptych-column",
+      "min": 1,
+      "max": 3
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_home_project_items",
+  "info": {
+    "displayName": "Élément numéroté",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "text": {
+      "type": "richtext",
+      "required": true
+    }
+  }
+}

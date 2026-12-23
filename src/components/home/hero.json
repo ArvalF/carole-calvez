@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_home_heros",
+  "info": {
+    "displayName": "Couverture",
+    "icon": "landscape"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ],
+      "required": true
+    }
+  }
+}
