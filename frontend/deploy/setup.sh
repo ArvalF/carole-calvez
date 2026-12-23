@@ -20,7 +20,7 @@ CMS_URL="${CMS_URL%/}" # sans « / » final
 PORT="${PORT:-3001}"
 STRAPI_URL="${STRAPI_URL:-$CMS_URL}"
 APP_DIR="${APP_DIR:-/var/www/carole}"
-REPO_URL="${REPO_URL:-git@github.com:ArvalF/carole-calvez.git}"
+REPO_URL="${REPO_URL:-https://github.com/ArvalF/carole-calvez.git}"
 
 if [ "$(id -u)" -eq 0 ]; then
   echo "❌ Ne pas lancer en root : PM2 et nvm s'installent pour l'utilisateur courant" >&2

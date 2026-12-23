@@ -103,8 +103,8 @@ Serveur Debian/Ubuntu, avec PM2 (process `carole-frontend`, port 3001) derrière
 Strapi est hébergé séparément (`https://strapi.bureaucarolecalvez.com`, valeur par défaut de `setup.sh`) ; son URL se change
 ensuite dans `frontend/.env` du serveur : `NUXT_STRAPI_URL` (données) et `NUXT_PUBLIC_CMS_URL` (images), puis `./deploy/restart.sh`.
 
-**Première installation** — DNS du domaine déjà pointé sur le serveur, Strapi démarré, clé SSH du serveur autorisée sur
-le dépôt GitHub. Copier `setup.sh` sur le serveur puis, avec un utilisateur ayant sudo (pas root) :
+**Première installation** — DNS du domaine déjà pointé sur le serveur, Strapi démarré. (Si le dépôt devient privé :
+clé SSH du serveur en *Deploy key* et `REPO_URL=git@github.com:ArvalF/carole-calvez.git`.) Copier `setup.sh` sur le serveur puis, avec un utilisateur ayant sudo (pas root) :
 
 ```bash
 ./setup.sh
