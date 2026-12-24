@@ -8,7 +8,7 @@
   --text-project-lead: 1.5rem;            --text-project-lead--line-height: 2.0625rem;     /* 24/33 contexte desktop */
   --text-project-lead-sm: 1.4375rem;      --text-project-lead-sm--line-height: 1.75rem;    /* 23/28 contexte mobile */
   --text-project-label: 0.625rem;         --text-project-label--line-height: 1.0625rem;    /* 10/17 [ SUJET D'ÉTUDE ] desktop */
-  --text-card-title: 3.4375rem;           --text-card-title--line-height: 3.8125rem;       /* 55/61 titre sur vignette */
+  --text-card-title: 2.9375rem;           --text-card-title--line-height: 3.25rem;         /* 47/52 titre sur vignette (maquette 55/61, réduit pour que « momification » tienne sans césure) */
 
   /* Largeurs */
   --container-project-context: 50.6875rem; /* 811 texte de contexte */
