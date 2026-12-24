@@ -60,6 +60,8 @@ export interface About extends StrapiDocument {
 /** Single type `announcement` : pop-up « annonce importante » */
 export interface Announcement extends StrapiDocument {
   enabled: boolean
+  /** Heures avant réaffichage après fermeture (0 : à chaque arrivée, vide : 24) */
+  repeatDelayHours?: number | null
   kicker: string
   /** Markdown inline : le lien d'inscription peut y être placé */
   text: string

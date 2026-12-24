@@ -5,7 +5,7 @@
     "singularName": "announcement",
     "pluralName": "announcements",
     "displayName": "Annonce",
-    "description": "Fenêtre d’annonce affichée une fois par visite"
+    "description": "Fenêtre d’annonce affichée à l’arrivée sur le site, puis à nouveau après un délai réglable"
   },
   "options": {
     "draftAndPublish": true
@@ -19,6 +19,16 @@
     "enabled": {
       "type": "boolean",
       "default": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "repeatDelayHours": {
+      "type": "integer",
+      "default": 24,
+      "min": 0,
       "pluginOptions": {
         "i18n": {
           "localized": false

@@ -3,7 +3,7 @@ import type { Project } from '#shared/types/content'
 
 /**
  * Projet de l'index des réalisations : « [ I ] », filet, couverture puis
- * titre, « [ CATÉGORIE ] Client », extrait et lien « [ Voir ↗ ] ».
+ * titre, « [ CATÉGORIE ] Client », extrait et lien « [ VOIR ↗ ] ».
  * Mobile : une colonne, la ligne de méta passe au-dessus du titre.
  */
 const props = withDefaults(defineProps<{
@@ -77,7 +77,7 @@ const to = computed(() => localePath(`/projets/${props.project.slug}`))
             :to="to"
             class="text-muted transition-colors hover:text-default"
           >
-            [ {{ viewLabel }} <UiArrowUpRight /> ]<span class="sr-only"> : {{ project.title }}</span>
+            [ <span class="uppercase">{{ viewLabel }}</span> <UiArrowUpRight /> ]<span class="sr-only"> : {{ project.title }}</span>
           </NuxtLink>
         </p>
       </div>

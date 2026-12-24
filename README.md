@@ -130,7 +130,8 @@ gardées dans `frontend/releases/`. La relance coupe le site environ une seconde
 ## Front
 
 Pages : `/` (home en dynamic zone), `/projets`, `/projets/[slug]`, `/conferences`, `/laboratoire`.
-« À propos » est une modale (pas une page) ouverte depuis la navigation ; la pop-up d'annonce s'affiche une fois par session.
+« À propos » est une modale (pas une page) ouverte depuis la navigation ; la pop-up d'annonce s'affiche à l'arrivée sur le site, puis à nouveau
+après le délai réglé dans Strapi (`repeatDelayHours`, 24 h par défaut) ou dès qu'une nouvelle version est publiée.
 
 - **Accès CMS** : toujours via le proxy Nitro `server/api/cms/[...path].get.ts` (liste blanche `server/utils/cms-endpoints.ts`, cache 60 s)
   et les composables `useStrapiSingle` / `useStrapiCollection` / `useStrapiBySlug` (`app/composables/useStrapi.ts`).

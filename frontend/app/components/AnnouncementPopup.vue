@@ -1,24 +1,41 @@
 <script setup lang="ts">
 import type { Announcement } from '#shared/types/global'
 
-/** Pop-up « annonce importante » : affichée une fois par session lorsqu'elle est activée dans Strapi. */
+/**
+ * Pop-up « annonce importante », activée dans Strapi : affichée à l'arrivée sur le site.
+ * Une fois fermée, elle ne revient qu'après `repeatDelayHours`, ou si une nouvelle version est publiée.
+ */
 defineProps<{
   siteName: string
 }>()
 
+const DEFAULT_REPEAT_DELAY_HOURS = 24
+const HOUR_MS = 3_600_000
+
 const { isOpen, open, close } = useOverlay()
 const visible = isOpen('announcement')
-const dismissed = useSessionStorage('announcement-dismissed', '')
+/** Date de la dernière fermeture (ms), 0 si jamais fermée */
+const dismissedAt = useLocalStorage('announcement-dismissed-at', 0)
+/** Une seule vérification par arrivée : pas de réouverture en naviguant ou en changeant de langue */
+const checked = useState('announcement:checked', () => false)
 
 const { data } = useStrapiSingle<Announcement>('announcement', {}, { server: false, lazy: true })
 const announcement = computed(() => data.value?.data ?? null)
 
+const isDue = ({ repeatDelayHours, publishedAt }: Announcement) => {
+  const delay = (repeatDelayHours ?? DEFAULT_REPEAT_DELAY_HOURS) * HOUR_MS
+  const republished = publishedAt !== null && Date.parse(publishedAt) > dismissedAt.value
+  return republished || Date.now() - dismissedAt.value >= delay
+}
+
 watch(announcement, (value) => {
-  if (value?.enabled && dismissed.value !== value.updatedAt) open('announcement')
+  if (!value || checked.value) return
+  checked.value = true
+  if (value.enabled && isDue(value)) open('announcement')
 }, { immediate: true })
 
 const dismiss = () => {
-  if (announcement.value) dismissed.value = announcement.value.updatedAt
+  dismissedAt.value = Date.now()
   close()
 }
 </script>
