@@ -1,5 +1,6 @@
 import type { StrapiBlockBase, StrapiLink, StrapiMedia } from './strapi'
 import type { Conference, Figure, Project } from './content'
+import type { ProjectImagePairBlock } from './project'
 
 /**
  * Blocs de la dynamic zone `blocks` de la home (`home-page`).
@@ -110,6 +111,7 @@ export type HomeBlock
     | TriptychBlock
     | ImageTextBlock
     | CentralImagesBlock
+    | ProjectImagePairBlock
     | ReferencesIndexBlock
     | SmallImageBlock
     | InterventionsIndexBlock

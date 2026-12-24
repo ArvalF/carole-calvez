@@ -13,6 +13,7 @@ const { data, error } = await useStrapiSingle<HomePage>('home-page', {
         'home.triptych': { populate: { columns: { populate: { image: true } } } },
         'home.image-text': { populate: { figure: { populate: { image: true } } } },
         'home.central-images': { populate: { figures: { populate: { image: true } } } },
+        'project.image-pair': { populate: { items: { populate: { figure: { populate: { image: true } } } } } },
         'home.references-index': { populate: { link: true, projects: { fields: ['title', 'slug', 'year', 'subtitle'] } } },
         'home.small-image': { populate: { figure: { populate: { image: true } } } },
         'home.interventions-index': { populate: { link: true, conferences: { fields: ['title', 'slug', 'event', 'year'] } } },

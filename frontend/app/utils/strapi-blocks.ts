@@ -10,6 +10,7 @@ export const homeBlockRegistry: Record<HomeBlockComponent, Component> = {
   'home.triptych': defineAsyncComponent(() => import('~/components/blocks/home/Triptych.vue')),
   'home.image-text': defineAsyncComponent(() => import('~/components/blocks/home/ImageText.vue')),
   'home.central-images': defineAsyncComponent(() => import('~/components/blocks/home/CentralImages.vue')),
+  'project.image-pair': defineAsyncComponent(() => import('~/components/blocks/project/ImagePair.vue')),
   'home.references-index': defineAsyncComponent(() => import('~/components/blocks/home/ReferencesIndex.vue')),
   'home.small-image': defineAsyncComponent(() => import('~/components/blocks/home/SmallImage.vue')),
   'home.interventions-index': defineAsyncComponent(() => import('~/components/blocks/home/InterventionsIndex.vue')),

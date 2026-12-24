@@ -896,6 +896,7 @@ export interface ApiHomePageHomePage extends Struct.SingleTypeSchema {
         'home.triptych',
         'home.image-text',
         'home.central-images',
+        'project.image-pair',
         'home.references-index',
         'home.small-image',
         'home.interventions-index',
