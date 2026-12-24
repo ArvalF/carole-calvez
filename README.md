@@ -76,6 +76,7 @@ Le contenu modifié n'apparaît sur le site qu'une fois **publié** (bouton *Pub
 
 Composants : `shared.*` (link, figure, seo), `layout.*` (nav-item, credit), `about.*`, `home.*`, `project.*`, `laboratory.*`
 (`backend/src/components/`), calqués sur les types de `frontend/shared/types/`.
+Couverture de l'accueil (`home.hero`) : liste de duos d'images (`home.image-duo`), un duo est tiré au hasard dans le navigateur à chaque chargement.
 Projets et conférences s'ordonnent par glisser-déposer (champ `sortOrder`, plugin `sortable-entries`) ; le front trie par `sortOrder` puis `year`.
 
 Pour exposer un nouveau type au front : l'ajouter dans `backend/src/bootstrap/permissions.ts`

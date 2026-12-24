@@ -6,7 +6,7 @@ const { data, error } = await useStrapiSingle<HomePage>('home-page', {
     seo: { populate: { shareImage: true } },
     blocks: {
       on: {
-        'home.hero': { populate: { images: true } },
+        'home.hero': { populate: { duos: { populate: { left: true, right: true } } } },
         'home.main-description': true,
         'home.projects': { populate: { items: true, link: true, figure: { populate: { image: true } } } },
         'home.image-caption': { populate: { figure: { populate: { image: true } } } },

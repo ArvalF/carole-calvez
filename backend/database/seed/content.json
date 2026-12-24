@@ -978,14 +978,16 @@
         {
           "__component": "home.hero",
           "title": "Recherche, Création et Scénographie olfactive",
-          "images": [
+          "duos": [
             {
-              "$media": "fleur-blanche-orange.jpg",
-              "alt": "Fleur blanche photographiée en mouvement sur fond orange"
-            },
-            {
-              "$media": "flacon-curcuma.jpg",
-              "alt": "Ballon de laboratoire et flacon d’extrait de curcuma"
+              "left": {
+                "$media": "fleur-blanche-orange.jpg",
+                "alt": "Fleur blanche photographiée en mouvement sur fond orange"
+              },
+              "right": {
+                "$media": "flacon-curcuma.jpg",
+                "alt": "Ballon de laboratoire et flacon d’extrait de curcuma"
+              }
             }
           ]
         },

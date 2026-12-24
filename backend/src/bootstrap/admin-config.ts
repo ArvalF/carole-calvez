@@ -91,7 +91,9 @@ const FIELDS: Record<string, Field> = {
 /** Surcharges par type : 'uid.champ' */
 const OVERRIDES: Record<string, Partial<Field>> = {
   'home.hero.title': { description: LINES },
-  'home.hero.images': { description: 'Deux photos plein écran.' },
+  'home.hero.duos': { label: 'Duos d’images', description: 'Un duo est tiré au hasard à chaque chargement du site. Un seul duo = toujours le même.' },
+  'home.image-duo.left': { label: 'Image de gauche', description: 'Seule image du duo affichée sur mobile.' },
+  'home.image-duo.right': { label: 'Image de droite', description: 'Affichée sur ordinateur uniquement.' },
   'home.project-item.title': { description: `Affiché en capitales. ${LINES}` },
   'home.projects.intro': { label: 'Texte d’introduction' },
   'home.triptych.intro': { label: 'Texte d’introduction' },

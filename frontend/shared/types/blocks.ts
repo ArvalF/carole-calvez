@@ -10,11 +10,18 @@ interface NavigableBlock extends StrapiBlockBase {
   navTitle: string | null
 }
 
-/** `home.hero` — titre sur deux photos de couverture plein écran */
+/** Duo de photos de couverture (composant `home.image-duo`) */
+export interface ImageDuo {
+  id: number
+  left: StrapiMedia
+  right: StrapiMedia
+}
+
+/** `home.hero` — titre sur un duo de photos plein écran, tiré au hasard à chaque chargement */
 export interface HeroBlock extends StrapiBlockBase {
   __component: 'home.hero'
   title: string
-  images: StrapiMedia[]
+  duos: ImageDuo[]
 }
 
 /** `home.main-description` — grand texte d'introduction centré */

@@ -18,9 +18,17 @@ export const homePageMock: HomePage = {
       id: 1,
       __component: 'home.hero',
       title: 'Recherche, Création et Scénographie olfactive',
-      images: [
-        mockMedia('fleur-blanche-orange', 'Fleur blanche photographiée en mouvement sur fond orange'),
-        mockMedia('flacon-curcuma', 'Ballon de laboratoire et flacon d’extrait de curcuma'),
+      duos: [
+        {
+          id: 1,
+          left: mockMedia('fleur-blanche-orange', 'Fleur blanche photographiée en mouvement sur fond orange'),
+          right: mockMedia('flacon-curcuma', 'Ballon de laboratoire et flacon d’extrait de curcuma'),
+        },
+        {
+          id: 2,
+          left: mockMedia('flacon-curcuma', 'Ballon de laboratoire et flacon d’extrait de curcuma'),
+          right: mockMedia('fleur-blanche-orange', 'Fleur blanche photographiée en mouvement sur fond orange'),
+        },
       ],
     },
     {
