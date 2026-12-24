@@ -10,10 +10,4 @@
   --spacing-lab-col-gap: 1.28125rem;     /* 20.5 */
   --aspect-lab-axis: 480 / 698;          /* image d'axe desktop */
   --aspect-lab-axis-sm: 349 / 439;       /* image d'axe mobile */
-
-  /* Petite image légendée (portrait) */
-  --container-lab-portrait: 11.25rem;    /* 180 desktop */
-  --container-lab-portrait-sm: 10.75rem; /* 172 mobile */
-  --aspect-lab-portrait: 180 / 232;
-  --aspect-lab-portrait-sm: 172 / 216;
 }
