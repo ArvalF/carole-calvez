@@ -43,7 +43,7 @@ const projectEntries = computed(() => about.value?.latestProjects.map(project =>
         <a
           v-if="about.cv"
           :href="resolveUrl(about.cv.url)"
-          class="ml-1 font-sans text-link text-muted transition-colors hover:text-default"
+          class="mt-5.75 block w-fit font-sans text-input text-muted transition-colors hover:text-default"
           download
         >{{ about.cvLabel }}</a>
       </p>
