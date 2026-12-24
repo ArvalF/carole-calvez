@@ -1,0 +1,26 @@
+{
+    "collectionName": "components_home_image_duos",
+    "info": {
+        "displayName": "Duo d’images",
+        "icon": "apps"
+    },
+    "options": {},
+    "attributes": {
+        "left": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ],
+            "required": true
+        },
+        "right": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ],
+            "required": true
+        }
+    }
+}

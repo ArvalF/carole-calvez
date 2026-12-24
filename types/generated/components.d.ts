@@ -42,7 +42,14 @@ export interface HomeHero extends Struct.ComponentSchema {
     icon: 'landscape';
   };
   attributes: {
-    images: Schema.Attribute.Media<'images', true> & Schema.Attribute.Required;
+    duos: Schema.Attribute.Component<'home.image-duo', true> &
+      Schema.Attribute.Required &
+      Schema.Attribute.SetMinMax<
+        {
+          min: 1;
+        },
+        number
+      >;
     title: Schema.Attribute.Text & Schema.Attribute.Required;
   };
 }
@@ -58,6 +65,18 @@ export interface HomeImageCaption extends Struct.ComponentSchema {
       Schema.Attribute.Required;
     navTitle: Schema.Attribute.String;
     text: Schema.Attribute.RichText & Schema.Attribute.Required;
+  };
+}
+
+export interface HomeImageDuo extends Struct.ComponentSchema {
+  collectionName: 'components_home_image_duos';
+  info: {
+    displayName: 'Duo d\u2019images';
+    icon: 'apps';
+  };
+  attributes: {
+    left: Schema.Attribute.Media<'images'> & Schema.Attribute.Required;
+    right: Schema.Attribute.Media<'images'> & Schema.Attribute.Required;
   };
 }
 
@@ -420,6 +439,7 @@ declare module '@strapi/strapi' {
       'home.central-images': HomeCentralImages;
       'home.hero': HomeHero;
       'home.image-caption': HomeImageCaption;
+      'home.image-duo': HomeImageDuo;
       'home.image-text': HomeImageText;
       'home.interventions-index': HomeInterventionsIndex;
       'home.main-description': HomeMainDescription;
