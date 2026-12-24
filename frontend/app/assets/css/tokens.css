@@ -17,6 +17,7 @@
   --color-paper: #ffffff;
   --color-ink: #000000;
   --color-ink-muted: rgb(0 0 0 / 0.5);
+  --color-ink-nav: rgb(0 0 0 / 0.6);      /* liens de l’en-tête au repos (noir au survol) */
   --color-ink-dimmed: rgb(0 0 0 / 0.2);
   --color-ink-faint: rgb(0 0 0 / 0.25);
   --color-sage: #7e9c20;
@@ -100,6 +101,7 @@
   --ui-bg: var(--color-paper);
   --ui-text: var(--color-ink);
   --ui-text-muted: var(--color-ink-muted);
+  --ui-text-nav: var(--color-ink-nav);
   --ui-text-dimmed: var(--color-ink-dimmed);
   --ui-text-faint: var(--color-ink-faint);
   --ui-text-inverted: var(--color-paper);
@@ -111,6 +113,7 @@
 
 @utility text-default { color: var(--ui-text); }
 @utility text-muted { color: var(--ui-text-muted); }
+@utility text-nav { color: var(--ui-text-nav); }
 @utility text-dimmed { color: var(--ui-text-dimmed); }
 @utility text-faint { color: var(--ui-text-faint); }
 @utility text-inverted { color: var(--ui-text-inverted); }

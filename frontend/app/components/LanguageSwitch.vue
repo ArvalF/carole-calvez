@@ -36,7 +36,7 @@ const items = computed(() => locales.value.map(item => ({
         :lang="item.code"
         :hreflang="item.code"
         :aria-label="item.name"
-        class="text-muted hover:text-default"
+        class="text-nav transition-colors duration-300 hover:text-default"
       >
         {{ item.label }}
       </NuxtLink>

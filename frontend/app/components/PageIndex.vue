@@ -1,7 +1,7 @@
 <script setup lang="ts">
 /**
  * Index de sections fixe en haut à gauche (desktop) : « I. Laboratoire de recherche… ».
- * Les sections déjà atteintes sont en noir, les suivantes atténuées.
+ * Les sections déjà atteintes sont en noir, les suivantes atténuées (noires au survol).
  */
 const props = defineProps<{
   items: PageIndexItem[]
@@ -25,7 +25,7 @@ const { active } = useScrollSpy(() => props.items.map(item => item.id))
       <li
         v-for="(item, index) in items"
         :key="item.id"
-        class="flex items-baseline transition-colors duration-300"
+        class="flex items-baseline transition-colors duration-300 has-[a:hover]:text-default"
         :class="index <= Math.max(active, 0) ? 'text-default' : 'text-dimmed'"
       >
         <UiNumeral
