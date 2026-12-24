@@ -567,7 +567,7 @@ export interface ApiAboutAbout extends Struct.SingleTypeSchema {
 export interface ApiAnnouncementAnnouncement extends Struct.SingleTypeSchema {
   collectionName: 'announcements';
   info: {
-    description: 'Fen\u00EAtre d\u2019annonce affich\u00E9e une fois par visite';
+    description: 'Fen\u00EAtre d\u2019annonce affich\u00E9e \u00E0 l\u2019arriv\u00E9e sur le site, puis \u00E0 nouveau apr\u00E8s un d\u00E9lai r\u00E9glable';
     displayName: 'Annonce';
     pluralName: 'announcements';
     singularName: 'announcement';
@@ -611,6 +611,19 @@ export interface ApiAnnouncementAnnouncement extends Struct.SingleTypeSchema {
       'api::announcement.announcement'
     >;
     publishedAt: Schema.Attribute.DateTime;
+    repeatDelayHours: Schema.Attribute.Integer &
+      Schema.Attribute.SetPluginOptions<{
+        i18n: {
+          localized: false;
+        };
+      }> &
+      Schema.Attribute.SetMinMax<
+        {
+          min: 0;
+        },
+        number
+      > &
+      Schema.Attribute.DefaultTo<24>;
     text: Schema.Attribute.Text &
       Schema.Attribute.Required &
       Schema.Attribute.SetPluginOptions<{

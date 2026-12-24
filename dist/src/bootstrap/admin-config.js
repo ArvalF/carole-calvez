@@ -48,6 +48,7 @@ const FIELDS = {
     latestProjects: { label: 'Derniers projets' },
     lists: { label: 'Listes' },
     enabled: { label: 'Afficher l’annonce', description: 'Décocher pour masquer la fenêtre.' },
+    repeatDelayHours: { label: 'Délai avant réaffichage (heures)', description: 'Temps après fermeture avant que l’annonce réapparaisse à l’arrivée sur le site. 24 = une fois par jour, 168 = une fois par semaine, 0 = à chaque arrivée. Vide = 24.' },
     kicker: { label: 'Sur-titre', description: 'Ex. : Prochainement' },
     text: { label: 'Texte', description: MARKDOWN },
     details: { label: 'Adresse / détails', description: LINES },
