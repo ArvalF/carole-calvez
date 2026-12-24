@@ -26,7 +26,7 @@ const to = computed(() => localePath(`/projets/${props.project.slug}`))
 <template>
   <article
     :id="anchor"
-    class="scroll-mt-header-top"
+    class="scroll-mt-22"
   >
     <p class="font-sans text-meta-lg lg:text-project-numeral">
       [ {{ toRoman(index) }} ]

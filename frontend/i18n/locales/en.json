@@ -2,6 +2,7 @@
   "labels": {
     "close": "Close ×",
     "openMenu": "Open menu",
+    "closeMenu": "Close menu",
     "mainNavigation": "Main navigation",
     "sectionIndex": "Page contents",
     "newsletterEmail": "Email address",

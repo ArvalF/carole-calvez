@@ -1,26 +1,31 @@
 <script setup lang="ts">
 import type { Global } from '#shared/types/global'
 
-/** En-tête (défile avec la page) : logo centré ; navigation à droite (desktop) ou bouton menu (mobile). */
+/** En-tête fixe, transparent en haut de page puis sur fond blanc dès qu'on défile : logo centré ; navigation à droite (desktop) ou bouton menu (mobile). */
 defineProps<{
   global: Global
 }>()
 
-const { open, isOpen } = useOverlay()
+const { current: currentOverlay, open, close, isOpen } = useOverlay()
 const menuOpen = isOpen('menu')
 const { t } = useI18n()
+const { y } = useWindowScroll()
 </script>
 
 <template>
-  <header class="pointer-events-none absolute inset-x-0 top-0 z-30 px-header pt-header-top-sm lg:pt-header-top">
-    <div class="relative flex items-start justify-end">
+  <!-- Mobile : au-dessus des panneaux (z-40), pour que le bouton menu reste entier et cliquable -->
+  <header
+    class="pointer-events-none fixed inset-x-0 top-0 z-30 max-lg:z-50 px-header pt-header-top-sm pb-3 transition-colors duration-300 lg:pt-header-top"
+    :class="{ 'bg-default': y > 0, 'max-lg:bg-default': currentOverlay }"
+  >
+    <div class="relative flex min-h-4.5 items-start justify-end">
       <button
         type="button"
         class="pointer-events-auto absolute top-1 left-0 lg:hidden"
-        :aria-label="t('labels.openMenu')"
+        :aria-label="menuOpen ? t('labels.closeMenu') : t('labels.openMenu')"
         :aria-expanded="menuOpen"
         aria-haspopup="dialog"
-        @click="open('menu')"
+        @click="menuOpen ? close() : open('menu')"
       >
         <svg
           width="17"
