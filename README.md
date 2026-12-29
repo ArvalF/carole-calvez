@@ -88,7 +88,8 @@ et dans la liste blanche `frontend/server/utils/cms-endpoints.ts`.
 
 - `backend/.env` (généré, non versionné) — modèle : `backend/.env.example`
   - `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `SMTP_PASSWORD`, `SMTP_FROM` : envoi des mails (invitations, mot de passe oublié)
-  - `PUBLIC_URL` : URL publique de Strapi, **obligatoire en production** (sinon les liens des mails pointent vers `http://0.0.0.0:1337`)
+  - `PUBLIC_URL` (facultatif) : URL publique de Strapi pour les liens des mails ; par défaut `http://localhost:1337` en local et
+    `https://strapi.bureaucarolecalvez.com` en production (`backend/config/server.ts`)
 - `frontend/.env` — modèle commenté : `frontend/.env.example`
   - `NUXT_STRAPI_MOCK=true` (défaut) : le front sert les fixtures de `frontend/server/mocks` au lieu d'appeler Strapi ;
     `false` pour lire Strapi (réglage actuel de `frontend/.env`)
