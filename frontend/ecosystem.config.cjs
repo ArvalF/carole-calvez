@@ -7,13 +7,15 @@ const { existsSync, readFileSync } = require('node:fs')
 const { join } = require('node:path')
 const { parseEnv } = require('node:util')
 
-const envFile = join(__dirname, '.env')
+/** Dossier du site en ligne, défini par deploy/common.sh : peut différer du clone git. */
+const appDir = process.env.DEPLOY_DIR || __dirname
+const envFile = join(appDir, '.env')
 const env = existsSync(envFile) ? parseEnv(readFileSync(envFile, 'utf8')) : {}
 
 module.exports = {
   apps: [{
     name: 'carole-frontend',
-    cwd: __dirname,
+    cwd: appDir,
     /** `current` pointe sur la dernière version construite (voir deploy/redeploy.sh). */
     script: './current/server/index.mjs',
     /** Mode fork + Node explicite : en cluster, PM2 imposerait la version de Node de son démon. */

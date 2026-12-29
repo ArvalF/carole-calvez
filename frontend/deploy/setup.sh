@@ -6,7 +6,8 @@
 # À lancer SUR LE SERVEUR, avec un utilisateur normal ayant sudo (pas en root).
 # Strapi est hébergé ailleurs : seul le front est installé ici.
 # Options (ex. PORT=3002 ./setup.sh) : DOMAIN (bureaucarolecalvez.com), PORT (3001),
-#   APP_DIR (/var/www/carole), REPO_URL,
+#   REPO_URL, APP_DIR (/var/www/carole ; si différent, lancer ensuite redeploy.sh et restart.sh
+#     avec DEPLOY_DIR=<APP_DIR>/frontend),
 #   CMS_URL    URL publique de Strapi (https://strapi.bureaucarolecalvez.com)
 #   STRAPI_URL URL de Strapi vue du serveur, si différente (par défaut CMS_URL)
 
@@ -37,6 +38,7 @@ if [ ! -d "$APP_DIR/.git" ]; then
   sudo chown "$(id -un):$(id -gn)" "$APP_DIR"
   git clone --branch main "$REPO_URL" "$APP_DIR"
 fi
+export DEPLOY_DIR="$APP_DIR/frontend"
 . "$APP_DIR/frontend/deploy/common.sh"
 
 echo "🌱 Node.js (nvm) et PM2"

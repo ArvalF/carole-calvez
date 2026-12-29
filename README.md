@@ -98,7 +98,7 @@ et dans la liste blanche `frontend/server/utils/cms-endpoints.ts`.
 ### Verrou temporaire (site en développement)
 
 Affiche « Interface en cours de développement » et demande un mot de passe avant tout accès au site
-(`frontend/server/middleware/site-lock.ts`). Dans `frontend/.env` :
+(`frontend/server/middleware/site-lock.ts`). Dans `frontend/.env` (sur le serveur : `/var/www/carole/frontend/.env`) :
 
 ```bash
 NUXT_SITE_LOCK_ENABLED=true            # false pour ouvrir le site à tous
@@ -122,7 +122,7 @@ Ne pas y lancer `npm run build`. `.env`, `.tmp/` (base SQLite) et `public/upload
 
 Serveur Debian/Ubuntu, avec PM2 (process `carole-frontend`, port 3001) derrière Nginx. Scripts dans `frontend/deploy/`.
 Strapi est hébergé séparément (`https://strapi.bureaucarolecalvez.com`, valeur par défaut de `setup.sh`) ; son URL se change
-ensuite dans `frontend/.env` du serveur : `NUXT_STRAPI_URL` (données) et `NUXT_PUBLIC_CMS_URL` (images), puis `./deploy/restart.sh`.
+ensuite dans `/var/www/carole/frontend/.env` : `NUXT_STRAPI_URL` (données) et `NUXT_PUBLIC_CMS_URL` (images), puis `./deploy/restart.sh`.
 
 **Première installation** — DNS du domaine déjà pointé sur le serveur, Strapi démarré. (Si le dépôt devient privé :
 clé SSH du serveur en *Deploy key* et `REPO_URL=git@github.com:ArvalF/carole-calvez.git`.) Copier `setup.sh` sur le serveur puis, avec un utilisateur ayant sudo (pas root) :
@@ -136,25 +136,28 @@ Domaine par défaut : `bureaucarolecalvez.com` (autre domaine : `DOMAIN=... ./se
 Le script installe Nginx, certbot, Node (nvm) et PM2, clone le dépôt dans `/var/www/carole`, crée `frontend/.env`,
 construit et lance le site, puis configure le démarrage automatique et HTTPS.
 
-**Déployer une modification** — `git push` sur `main`, puis sur le serveur, depuis n'importe quel dossier :
+**Déployer une modification** — `git push` sur `main`, puis sur le serveur, depuis le clone du dépôt :
 
 ```bash
-/var/www/carole/frontend/deploy/redeploy.sh
+/home/ubuntu/carole-calvez/frontend/deploy/redeploy.sh
 ```
 
-Sans `sh` ni `sudo` devant. Le script récupère le code, construit le site et le relance ; inutile de refaire `setup.sh` ou `git pull`.
-Ne pas le lancer depuis un autre clone du dépôt : le `.env` n'existe que dans `/var/www/carole/frontend` (erreur « `.env` manquant »).
+Le code est mis à jour et construit dans le clone, puis le build est placé dans `/var/www/carole/frontend`, qui contient
+le `.env` (aucun `.env` n'est nécessaire dans le clone), `releases/` et `current`. Autre dossier : `DEPLOY_DIR=... ./deploy/redeploy.sh`.
 
-**Autres commandes**, depuis `/var/www/carole/frontend` :
+Sans `sh` ni `sudo` devant. Le script récupère le code, construit le site et le relance ; inutile de refaire `setup.sh` ou `git pull`.
+L'utilisateur doit pouvoir écrire dans `/var/www/carole/frontend` et être celui qui a lancé PM2. Les modifications locales du clone sont perdues.
+
+**Autres commandes**, depuis `/home/ubuntu/carole-calvez/frontend` :
 
 | Besoin | Commande |
 |---|---|
 | Relancer (après modification de `.env`) | `./deploy/restart.sh` |
 | État / logs | `pm2 status` / `pm2 logs carole-frontend` |
-| Revenir en arrière | `ln -sfn releases/<version> current && ./deploy/restart.sh` |
+| Revenir en arrière | `ln -sfn releases/<version> /var/www/carole/frontend/current && ./deploy/restart.sh` |
 
 Le build ne touche pas au site en ligne : s'il échoue, l'ancienne version reste servie. Les 3 dernières versions sont
-gardées dans `frontend/releases/`. La relance coupe le site environ une seconde.
+gardées dans `/var/www/carole/frontend/releases/`. La relance coupe le site environ une seconde.
 
 ## Front
 
