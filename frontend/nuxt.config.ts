@@ -30,6 +30,11 @@ export default defineNuxtConfig({
     strapiToken: '',
     /** Sert les fixtures de `server/mocks` au lieu d'appeler Strapi — NUXT_STRAPI_MOCK */
     strapiMock: true,
+    /** Verrou temporaire par mot de passe — NUXT_SITE_LOCK_ENABLED / NUXT_SITE_LOCK_PASSWORD */
+    siteLock: {
+      enabled: false,
+      password: '',
+    },
     public: {
       /** URL publique des médias Strapi (/uploads) — NUXT_PUBLIC_CMS_URL */
       cmsUrl: 'http://localhost:1337',

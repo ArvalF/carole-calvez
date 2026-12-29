@@ -64,6 +64,9 @@ NUXT_STRAPI_TOKEN=
 NUXT_PUBLIC_CMS_URL=$CMS_URL
 # URL publique du site (hreflang / canonical)
 NUXT_PUBLIC_I18N_BASE_URL=https://$DOMAIN
+# Verrou temporaire : true = mot de passe demandé pour accéder au site
+NUXT_SITE_LOCK_ENABLED=false
+NUXT_SITE_LOCK_PASSWORD=
 ENV
   chmod 600 "$FRONT_DIR/.env"
 fi

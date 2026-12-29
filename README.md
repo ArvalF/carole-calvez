@@ -93,6 +93,22 @@ et dans la liste blanche `frontend/server/utils/cms-endpoints.ts`.
   - `NUXT_STRAPI_MOCK=true` (défaut) : le front sert les fixtures de `frontend/server/mocks` au lieu d'appeler Strapi ;
     `false` pour lire Strapi (réglage actuel de `frontend/.env`)
   - `NUXT_STRAPI_URL`, `NUXT_STRAPI_TOKEN` (serveur uniquement), `NUXT_PUBLIC_CMS_URL` (médias `/uploads`)
+  - `NUXT_SITE_LOCK_ENABLED`, `NUXT_SITE_LOCK_PASSWORD` : verrou temporaire, voir ci-dessous
+
+### Verrou temporaire (site en développement)
+
+Affiche « Interface en cours de développement » et demande un mot de passe avant tout accès au site
+(`frontend/server/middleware/site-lock.ts`). Dans `frontend/.env` :
+
+```bash
+NUXT_SITE_LOCK_ENABLED=true            # false pour ouvrir le site à tous
+NUXT_SITE_LOCK_PASSWORD='mot-de-passe' # ne jamais l'écrire dans un fichier versionné
+```
+
+Puis relancer : `./deploy/restart.sh` sur le serveur (sans rebuild), ou `npm run dev` en local. Pour désactiver, mettre `false`
+plutôt que supprimer la ligne (PM2 garderait l'ancienne valeur). L'accès est mémorisé 30 jours par navigateur ; changer le mot
+de passe le redemande à tout le monde. Verrou actif sans mot de passe défini : personne n'entre.
+Il ne protège ni l'API et les médias Strapi, ni la version statique GitHub Pages (`nuxt generate`).
 
 ## Déploiement du backend
 
