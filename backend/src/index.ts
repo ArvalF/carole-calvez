@@ -4,11 +4,13 @@ import { grantPublicPermissions } from './bootstrap/permissions';
 import { seedContent } from './bootstrap/seed';
 import { configureAdmin } from './bootstrap/admin-config';
 import { migrateHeroDuos } from './bootstrap/hero-duos';
+import { sendAdminInvitations } from './bootstrap/admin-invitations';
 
 export default {
   register(/* { strapi }: { strapi: Core.Strapi } */) {},
 
   async bootstrap({ strapi }: { strapi: Core.Strapi }) {
+    sendAdminInvitations(strapi);
     await ensureLocales(strapi);
     await grantPublicPermissions(strapi);
     await configureAdmin(strapi);

@@ -58,6 +58,8 @@ Français (langue par défaut, URL sans préfixe : `/projets`) et anglais (`/en/
 ### Accès pour la saisie
 
 Inviter chaque rédacteur via *Settings → Administration panel → Users → Invite new user* avec le rôle **Editor**.
+Il reçoit par mail un lien pour choisir son mot de passe (`backend/src/bootstrap/admin-invitations.ts`). Si le mail n'arrive pas,
+transmettre le lien affiché dans l'admin après la création ; la cause est dans les logs de Strapi (`[invitation]`).
 Le contenu modifié n'apparaît sur le site qu'une fois **publié** (bouton *Publish*).
 
 ## Contenu
@@ -85,6 +87,8 @@ et dans la liste blanche `frontend/server/utils/cms-endpoints.ts`.
 ## Configuration
 
 - `backend/.env` (généré, non versionné) — modèle : `backend/.env.example`
+  - `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `SMTP_PASSWORD`, `SMTP_FROM` : envoi des mails (invitations, mot de passe oublié)
+  - `PUBLIC_URL` : URL publique de Strapi, **obligatoire en production** (sinon les liens des mails pointent vers `http://0.0.0.0:1337`)
 - `frontend/.env` — modèle commenté : `frontend/.env.example`
   - `NUXT_STRAPI_MOCK=true` (défaut) : le front sert les fixtures de `frontend/server/mocks` au lieu d'appeler Strapi ;
     `false` pour lire Strapi (réglage actuel de `frontend/.env`)
@@ -116,11 +120,19 @@ Domaine par défaut : `bureaucarolecalvez.com` (autre domaine : `DOMAIN=... ./se
 Le script installe Nginx, certbot, Node (nvm) et PM2, clone le dépôt dans `/var/www/carole`, crée `frontend/.env`,
 construit et lance le site, puis configure le démarrage automatique et HTTPS.
 
-**Ensuite**, depuis `/var/www/carole/frontend` :
+**Déployer une modification** — `git push` sur `main`, puis sur le serveur, depuis n'importe quel dossier :
+
+```bash
+/var/www/carole/frontend/deploy/redeploy.sh
+```
+
+Sans `sh` ni `sudo` devant. Le script récupère le code, construit le site et le relance ; inutile de refaire `setup.sh` ou `git pull`.
+Ne pas le lancer depuis un autre clone du dépôt : le `.env` n'existe que dans `/var/www/carole/frontend` (erreur « `.env` manquant »).
+
+**Autres commandes**, depuis `/var/www/carole/frontend` :
 
 | Besoin | Commande |
 |---|---|
-| Déployer la dernière version de `main` | `./deploy/redeploy.sh` |
 | Relancer (après modification de `.env`) | `./deploy/restart.sh` |
 | État / logs | `pm2 status` / `pm2 logs carole-frontend` |
 | Revenir en arrière | `ln -sfn releases/<version> current && ./deploy/restart.sh` |
