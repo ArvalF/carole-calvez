@@ -38,6 +38,27 @@ const config = ({ env }) => ({
             },
         },
     },
+    // Envoi des mails par SMTP (invitations, mot de passe oublié) : variables SMTP_* du .env
+    email: {
+        config: {
+            provider: 'nodemailer',
+            providerOptions: {
+                host: env('SMTP_HOST'),
+                port: env.int('SMTP_PORT', 465),
+                // 465 : TLS dès la connexion ; autres ports (587) : STARTTLS
+                secure: env.int('SMTP_PORT', 465) === 465,
+                // Jamais de mot de passe envoyé en clair
+                requireTLS: Boolean(env('SMTP_USERNAME')),
+                // Sans identifiant (serveur SMTP de test local), pas d'authentification
+                auth: env('SMTP_USERNAME')
+                    ? { user: env('SMTP_USERNAME'), pass: env('SMTP_PASSWORD') }
+                    : undefined,
+            },
+            settings: {
+                defaultFrom: env('SMTP_FROM', env('SMTP_USERNAME')),
+            },
+        },
+    },
     // Tri des entrées par glisser-déposer : ajouter un champ entier `sortOrder` au collection type
     'sortable-entries': {
         enabled: true,
