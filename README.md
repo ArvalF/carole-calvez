@@ -196,7 +196,9 @@ après le délai réglé dans Strapi (`repeatDelayHours`, 24 h par défaut) ou d
 
 - **Accès CMS** : toujours via le proxy Nitro `server/api/cms/[...path].get.ts` (liste blanche `server/utils/cms-endpoints.ts`, cache 60 s)
   et les composables `useStrapiSingle` / `useStrapiCollection` / `useStrapiBySlug` (`app/composables/useStrapi.ts`).
-- **Cache** : pages (`swr: 60`) en production uniquement ; en dev le proxy CMS et les pages ne sont pas mis en cache.
+- **Cache** : uniquement dans le proxy CMS, 60 s, en production : un contenu publié apparaît au plus tard une minute après. Ne pas
+  ajouter de `routeRules` `swr` sur les pages : les caches s'empilent et l'ancien contenu reste servi. Si Strapi est en panne, le
+  dernier contenu connu est servi.
 - **Types Strapi attendus** : `frontend/shared/types/` (`strapi.ts` génériques, `global.ts` global/about/announcement,
   `content.ts` projects/conferences, `blocks.ts` blocs `home.*`, `project.ts`, `laboratory.ts`, `projects-page.ts`, `conferences.ts`).
 - **Mocks** : `frontend/server/mocks/` (même format de réponse que Strapi 5), images dans `frontend/public/mock/uploads`.

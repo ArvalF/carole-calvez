@@ -5,12 +5,6 @@ export default defineNuxtConfig({
 
   modules: ['@nuxt/fonts', '@vueuse/nuxt', '@nuxt/eslint', '@nuxtjs/i18n'],
 
-  /** Cache des pages (60 s) en production uniquement : en dev, les modifications Strapi s'affichent immédiatement. */
-  $production: {
-    routeRules: {
-      '/**': { swr: 60 },
-    },
-  },
   devtools: { enabled: true },
 
   app: {

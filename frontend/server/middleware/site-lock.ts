@@ -1,7 +1,6 @@
 /**
  * Verrou temporaire : tant qu'il est actif, seuls les visiteurs ayant le mot de passe accèdent au site.
  * Réglé dans `.env` : `NUXT_SITE_LOCK_ENABLED` et `NUXT_SITE_LOCK_PASSWORD` (aucun rebuild nécessaire).
- * Un middleware Nitro passe avant le cache des pages : la page de verrouillage n'y entre jamais.
  */
 export default defineEventHandler(async (event) => {
   const { siteLock } = useRuntimeConfig(event)
