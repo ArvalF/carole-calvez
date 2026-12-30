@@ -119,6 +119,8 @@ Le formulaire du pied de page ajoute chaque adresse à un carnet d'[Infomaniak C
    ```
 
 Si une inscription échoue, le visiteur est invité à réessayer et la cause est dans les logs du front (`[newsletter]`).
+Contre les robots : champ piège, 10 inscriptions par heure et par visiteur, 100 par jour au total (`newsletter.post.ts`). Les compteurs
+repartent à zéro à chaque relance du site.
 Il n'y a ni mail de confirmation ni désinscription automatique : supprimer la fiche à la main sur demande.
 La version statique GitHub Pages n'a pas de serveur : le formulaire n'y fonctionne pas.
 
