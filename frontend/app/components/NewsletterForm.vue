@@ -8,9 +8,18 @@ defineProps<{
 const { t } = useI18n()
 const email = ref('')
 const website = ref('')
-const state = ref<'idle' | 'pending' | 'success' | 'error'>('idle')
+const state = ref<'idle' | 'pending' | 'success' | 'invalid' | 'unavailable'>('idle')
 const inputId = useId()
 const messageId = useId()
+
+const message = computed(() => {
+  switch (state.value) {
+    case 'success': return t('labels.newsletterSuccess')
+    case 'invalid': return t('labels.newsletterError')
+    case 'unavailable': return t('labels.newsletterUnavailable')
+    default: return ''
+  }
+})
 
 const submit = async () => {
   state.value = 'pending'
@@ -19,8 +28,9 @@ const submit = async () => {
     state.value = 'success'
     email.value = ''
   }
-  catch {
-    state.value = 'error'
+  catch (error) {
+    // 422 : adresse refusée par la route ; sinon l'inscription n'a pas pu être enregistrée
+    state.value = error instanceof Error && 'statusCode' in error && error.statusCode === 422 ? 'invalid' : 'unavailable'
   }
 }
 </script>
@@ -44,8 +54,8 @@ const submit = async () => {
         required
         autocomplete="email"
         :placeholder="placeholder"
-        :aria-describedby="state === 'idle' ? undefined : messageId"
-        :aria-invalid="state === 'error'"
+        :aria-describedby="message ? messageId : undefined"
+        :aria-invalid="state === 'invalid'"
         class="min-w-0 flex-1 bg-transparent placeholder:text-muted focus:outline-none"
       >
       <input
@@ -66,12 +76,12 @@ const submit = async () => {
       </button>
     </div>
     <p
-      v-if="state === 'success' || state === 'error'"
+      v-if="message"
       :id="messageId"
       role="status"
       class="mt-1 text-muted"
     >
-      {{ state === 'success' ? t('labels.newsletterSuccess') : t('labels.newsletterError') }}
+      {{ message }}
     </p>
   </form>
 </template>

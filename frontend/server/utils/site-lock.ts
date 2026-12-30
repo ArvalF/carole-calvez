@@ -3,10 +3,7 @@ export const SITE_LOCK_COOKIE = 'carole_site_lock'
 export const SITE_LOCK_MAX_AGE = 60 * 60 * 24 * 30
 
 /** Valeur du cookie d'accès : dérivée du mot de passe, le changer redemande donc le mot de passe à tous. */
-export const siteLockToken = async (password: string): Promise<string> => {
-  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`carole-site-lock:${password}`))
-  return Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('')
-}
+export const siteLockToken = (password: string): Promise<string> => sha256Hex(`carole-site-lock:${password}`)
 
 /** Page autonome : ne dépend ni de Vue ni de Strapi, et ne laisse rien filtrer du site. */
 export const siteLockPage = (invalid: boolean): string => `<!DOCTYPE html>

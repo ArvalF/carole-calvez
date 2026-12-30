@@ -35,6 +35,12 @@ export default defineNuxtConfig({
       enabled: false,
       password: '',
     },
+    /** Carnet Infomaniak (CardDAV) recevant les inscrits à la newsletter — NUXT_CONTACTS_URL / _USER / _PASSWORD */
+    contacts: {
+      url: '',
+      user: '',
+      password: '',
+    },
     public: {
       /** URL publique des médias Strapi (/uploads) — NUXT_PUBLIC_CMS_URL */
       cmsUrl: 'http://localhost:1337',

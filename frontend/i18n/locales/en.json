@@ -8,6 +8,7 @@
     "newsletterEmail": "Email address",
     "newsletterSuccess": "Thank you, you are now subscribed.",
     "newsletterError": "Invalid email address.",
+    "newsletterUnavailable": "Your subscription could not be saved. Please try again later.",
     "toggleOpen": "Show details",
     "toggleClose": "Hide details",
     "newTab": "(new tab)",

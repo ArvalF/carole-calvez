@@ -95,6 +95,32 @@ et dans la liste blanche `frontend/server/utils/cms-endpoints.ts`.
     `false` pour lire Strapi (réglage actuel de `frontend/.env`)
   - `NUXT_STRAPI_URL`, `NUXT_STRAPI_TOKEN` (serveur uniquement), `NUXT_PUBLIC_CMS_URL` (médias `/uploads`)
   - `NUXT_SITE_LOCK_ENABLED`, `NUXT_SITE_LOCK_PASSWORD` : verrou temporaire, voir ci-dessous
+  - `NUXT_CONTACTS_URL`, `NUXT_CONTACTS_USER`, `NUXT_CONTACTS_PASSWORD` : carnet Infomaniak de la newsletter, voir ci-dessous
+
+### Newsletter (carnet Infomaniak Contacts)
+
+Le formulaire du pied de page ajoute chaque adresse à un carnet d'[Infomaniak Contacts](https://contacts.infomaniak.com), par CardDAV
+(`frontend/server/api/newsletter.post.ts` et `frontend/server/utils/contacts.ts`). Une adresse déjà présente n'est ni dupliquée ni modifiée.
+
+1. Dans Infomaniak Contacts, créer un carnet dédié (ex. « Newsletter »).
+2. Sur https://config.infomaniak.com, choisir la synchronisation des contacts : noter l'identifiant (ex. `AB12345`) et générer un mot de passe d'application.
+3. Lister les carnets pour trouver l'adresse du bon (le mot de passe est demandé) :
+
+   ```bash
+   curl -s -u AB12345 -X PROPFIND -H 'Depth: 1' https://sync.infomaniak.com/addressbooks/AB12345/ | grep -oE '(href|displayname)>[^<]+'
+   ```
+
+4. Remplir `frontend/.env` (sur le serveur : `/var/www/carole/frontend/.env`, puis `./deploy/restart.sh`) :
+
+   ```bash
+   NUXT_CONTACTS_URL=https://sync.infomaniak.com/addressbooks/AB12345/<carnet>
+   NUXT_CONTACTS_USER=AB12345
+   NUXT_CONTACTS_PASSWORD='mot-de-passe-d-application'
+   ```
+
+Si une inscription échoue, le visiteur est invité à réessayer et la cause est dans les logs du front (`[newsletter]`).
+Il n'y a ni mail de confirmation ni désinscription automatique : supprimer la fiche à la main sur demande.
+La version statique GitHub Pages n'a pas de serveur : le formulaire n'y fonctionne pas.
 
 ### Verrou temporaire (site en développement)
 

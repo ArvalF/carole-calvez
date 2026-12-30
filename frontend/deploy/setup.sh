@@ -69,6 +69,10 @@ NUXT_PUBLIC_I18N_BASE_URL=https://$DOMAIN
 # Verrou temporaire : true = mot de passe demandé pour accéder au site
 NUXT_SITE_LOCK_ENABLED=false
 NUXT_SITE_LOCK_PASSWORD=
+# Newsletter : carnet Infomaniak Contacts (voir README)
+NUXT_CONTACTS_URL=
+NUXT_CONTACTS_USER=
+NUXT_CONTACTS_PASSWORD=
 ENV
   chmod 600 "$FRONT_DIR/.env"
 fi

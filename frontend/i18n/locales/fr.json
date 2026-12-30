@@ -8,6 +8,7 @@
     "newsletterEmail": "Adresse email",
     "newsletterSuccess": "Merci, votre inscription est enregistrée.",
     "newsletterError": "Adresse email invalide.",
+    "newsletterUnavailable": "L’inscription n’a pas pu être enregistrée. Merci de réessayer plus tard.",
     "toggleOpen": "Afficher le détail",
     "toggleClose": "Masquer le détail",
     "newTab": "(nouvel onglet)",
